@@ -1,0 +1,1242 @@
+START OF EXECUTION OF PROGRAM CBTRN01C
+0000000000683580010001POS TERM  Purchase at Abshire-Lowe                                                                            0000005047G800000000Abshire-Lowe                                      North Enoshaven                                   72112     48594526128770652022-06-10 19:27:53.000000                                              
+SUCCESSFUL READ OF XREF
+CARD NUMBER: 4859452612877065
+ACCOUNT ID : 00000000007
+CUSTOMER ID: 000000007
+SUCCESSFUL READ OF ACCOUNT FILE
+
+0000000001774260030001OPERATOR  Return item at Nitzsche, Nicolas and Lowe                                                           0000009190}800000000Nitzsche, Nicolas and Lowe                        Fidelshire                                        53378     09279871086362322022-06-10 19:27:53.000000                                             
+INVALID CARD NUMBER FOR XREF
+CARD NUMBER  092798710863623 COULD NOT BE VERIFIED. SKIPPING TRANSACTION ID-
+000000000177426
+ 
+0000000006292564010001POS TERM  Purchase at Ernser, Roob and Gleason                                                                0000000678H800000000Ernser, Roob and Gleason                          North Makenziemouth                               78487-796560096191506745262022-06-10 19:27:53.000000                                            
+INVALID CARD NUMBER FOR XREF
+CARD NUMBER 6560096191506745 COULD NOT BE VERIFIED. SKIPPING TRANSACTION ID- 
+00000000062925
+  
+0000000009101861010001POS TERM  Purchase at Guann LLC                                                                               0000002817G800000000Guann LLC                                         South Lynn                                        51508-916680405804103486802022-06-10 19:27:53.000000                                           
+INVALID CARD NUMBER FOR XREF
+CARD NUMBER 1668040580410348 COULD NOT BE VERIFIED. SKIPPING TRANSACTION ID-  
+0000000009101
+   
+0000000010142252010001POS TERM  Purchase at Kertzmann-Schoen                                                                        0000004546F800000000Kertzmann-Schoen                                  East Eulahstad                                    98754-108956568305449812162022-06-10 19:27:53.000000                                          
+INVALID CARD NUMBER FOR XREF
+CARD NUMBER 1089565683054498 COULD NOT BE VERIFIED. SKIPPING TRANSACTION ID-   
+000000001014
+    
+0000000010229018010001POS TERM  Purchase at Gislason-Medhurst                                                                       0000008499I800000000Gislason-Medhurst                                 Colleenburgh                                      23712-208073793356346611422022-06-10 19:27:53.000000                                         
+INVALID CARD NUMBER FOR XREF
+CARD NUMBER -208073793356346 COULD NOT BE VERIFIED. SKIPPING TRANSACTION ID-    
+00000000102
+     
+0000000016259484030001OPERATOR  Return item at Sipes Inc                                                                            0000000567P800000000Sipes Inc                                         Emilioside                                        93329     40115008917773672022-06-10 19:27:53.000000                                        
+INVALID CARD NUMBER FOR XREF
+CARD NUMBER 9     4011500891 COULD NOT BE VERIFIED. SKIPPING TRANSACTION ID-     
+0000000016
+      
+0000000017874199010001POS TERM  Purchase at Legros Group                                                                            0000003736F800000000Legros Group                                      Carmeloborough                                    34849-512780405804103486802022-06-10 19:27:53.000000                                       
+INVALID CARD NUMBER FOR XREF
+CARD NUMBER 49-5127804058041 COULD NOT BE VERIFIED. SKIPPING TRANSACTION ID-      
+000000001
+       
+0000000019065428030001OPERATOR  Return item at Turcotte Group                                                                       0000005358Q800000000Turcotte Group                                    Andrewfurt                                        41346-378965035351817959922022-06-10 19:27:53.000000                                      
+INVALID CARD NUMBER FOR XREF
+CARD NUMBER 346-378965035351 COULD NOT BE VERIFIED. SKIPPING TRANSACTION ID-       
+00000000
+        
+0000000021711604010001POS TERM  Purchase at Gleason, Shanahan and Reynolds                                                          0000004161A800000000Gleason, Shanahan and Reynolds                    Myrticeport                                       21768-082395017337214298932022-06-10 19:27:53.000000                                     
+INVALID CARD NUMBER FOR XREF
+CARD NUMBER 1768-08239501733 COULD NOT BE VERIFIED. SKIPPING TRANSACTION ID-        
+0000000
+         
+0000000025430891010001POS TERM  Purchase at Beatty-Hessel                                                                           0000000943C800000000Beatty-Hessel                                     Simonisport                                       52595     32607636123375602022-06-10 19:27:53.000000                                    
+INVALID CARD NUMBER FOR XREF
+CARD NUMBER 52595     326076 COULD NOT BE VERIFIED. SKIPPING TRANSACTION ID-         
+000000
+          
+0000000028097268010001POS TERM  Purchase at Wolf, Cruickshank and Bode                                                              0000002502B800000000Wolf, Cruickshank and Bode                        Fritzchester                                      20195-515670941427510555512022-06-10 19:27:53.000000                                   
+INVALID CARD NUMBER FOR XREF
+CARD NUMBER  20195-515670941 COULD NOT BE VERIFIED. SKIPPING TRANSACTION ID-          
+00000
+           
+0000000030755266010001POS TERM  Purchase at Ratke LLC                                                                               0000008295E800000000Ratke LLC                                         Brendenfort                                       35302-649537662819841551542022-06-10 19:27:53.000000                                  
+INVALID CARD NUMBER FOR XREF
+CARD NUMBER   35302-64953766 COULD NOT BE VERIFIED. SKIPPING TRANSACTION ID-           
+0000
+            
+0000000032979555010001POS TERM  Purchase at Treutel-Leffler                                                                         0000000294D800000000Treutel-Leffler                                   New Nicolette                                     65014-004565092303625538162022-06-10 19:27:53.000000                                 
+INVALID CARD NUMBER FOR XREF
+CARD NUMBER    65014-0045650 COULD NOT BE VERIFIED. SKIPPING TRANSACTION ID-            
+000
+             
+0000000033688127010001POS TERM  Purchase at Schinner-Steuber                                                                        0000009589I800000000Schinner-Steuber                                  Schmittchester                                    50777-553537662819841551542022-06-10 19:27:53.000000                                
+INVALID CARD NUMBER FOR XREF
+CARD NUMBER     50777-553537 COULD NOT BE VERIFIED. SKIPPING TRANSACTION ID-             
+00
+              
+0000000040455859010001POS TERM  Purchase at Brekke, Bradtke and Weimann                                                             0000007154D800000000Brekke, Bradtke and Weimann                       Veummouth                                         18481-501311421676928789312022-06-10 19:27:53.000000                               
+INVALID CARD NUMBER FOR XREF
+CARD NUMBER      18481-50131 COULD NOT BE VERIFIED. SKIPPING TRANSACTION ID-              
+0
+               
+0000000043636099030001OPERATOR  Return item at Nader-Bayer                                                                          0000009456O800000000Nader-Bayer                                       Goyetteville                                      35324     29401393623004492022-06-10 19:27:53.000000                              
+INVALID CARD NUMBER FOR XREF
+CARD NUMBER       35324      COULD NOT BE VERIFIED. SKIPPING TRANSACTION ID-               
+
+                
+0000000051205286010001POS TERM  Purchase at Goodwin, Von and Krajcik                                                                0000006493C800000000Goodwin, Von and Krajcik                          Ericmouth                                         03874     70941427510555512022-06-10 19:27:53.000000                             
+INVALID CARD NUMBER FOR XREF
+CARD NUMBER        03874     COULD NOT BE VERIFIED. SKIPPING TRANSACTION ID-                
+                 
+0000000054288996010001POS TERM  Purchase at Cremin and Sons                                                                         0000005026F800000000Cremin and Sons                                   Bartonside                                        08677     45347841027139512022-06-10 19:27:53.000000                            
+INVALID CARD NUMBER FOR XREF
+CARD NUMBER         08677    COULD NOT BE VERIFIED. SKIPPING TRANSACTION ID-                
+                  
+0000000054727064010001POS TERM  Purchase at McDermott, Lockman and Weimann                                                          0000003031A800000000McDermott, Lockman and Weimann                    West Nedra                                        05293     10140865652243502022-06-10 19:27:53.000000                           
+INVALID CARD NUMBER FOR XREF
+CARD NUMBER          05293   COULD NOT BE VERIFIED. SKIPPING TRANSACTION ID-                
+                   
+0000000058866561010001POS TERM  Purchase at Blick-Rippin                                                                            0000001838H800000000Blick-Rippin                                      East Julien                                       87157     05000244537657402022-06-10 19:27:53.000000                          
+INVALID CARD NUMBER FOR XREF
+CARD NUMBER           87157  COULD NOT BE VERIFIED. SKIPPING TRANSACTION ID-                
+                    
+0000000060921254010001POS TERM  Purchase at Kihn-Quigley                                                                            0000007793C800000000Kihn-Quigley                                      New Katrine                                       42756-058457873512288793392022-06-10 19:27:53.000000                         
+INVALID CARD NUMBER FOR XREF
+CARD NUMBER            42756 COULD NOT BE VERIFIED. SKIPPING TRANSACTION ID-                
+                     
+0000000061394789030001OPERATOR  Return item at Heaney-Raynor                                                                        0000000709R800000000Heaney-Raynor                                     North Daisy                                       28696     27453037200020902022-06-10 19:27:53.000000                        
+INVALID CARD NUMBER FOR XREF
+CARD NUMBER             2869 COULD NOT BE VERIFIED. SKIPPING TRANSACTION ID-                
+                      
+0000000070754800010001POS TERM  Purchase at Blick, Kris and Gerlach                                                                 0000003551A800000000Blick, Kris and Gerlach                           Lake Shawnabury                                   65183-096309238771932473302022-06-10 19:27:53.000000                       
+INVALID CARD NUMBER FOR XREF
+CARD NUMBER              651 COULD NOT BE VERIFIED. SKIPPING TRANSACTION ID-                
+                       
+0000000072220498010001POS TERM  Purchase at Graham LLC                                                                              0000006601A800000000Graham LLC                                        Ozellaside                                        89313-074763492503316485092022-06-10 19:27:53.000000                      
+INVALID CARD NUMBER FOR XREF
+CARD NUMBER               89 COULD NOT BE VERIFIED. SKIPPING TRANSACTION ID-                
+                        
+0000000084515950010001POS TERM  Purchase at Bradtke Group                                                                           0000003250{800000000Bradtke Group                                     Gerardland                                        63873     89313693518947832022-06-10 19:27:53.000000                     
+INVALID CARD NUMBER FOR XREF
+CARD NUMBER                6 COULD NOT BE VERIFIED. SKIPPING TRANSACTION ID-                
+                         
+0000000085824369010001POS TERM  Purchase at Pollich-Mosciski                                                                        0000009997G800000000Pollich-Mosciski                                  Georgettemouth                                    85890     39991692463758852022-06-10 19:27:53.000000                    
+INVALID CARD NUMBER FOR XREF
+CARD NUMBER                  COULD NOT BE VERIFIED. SKIPPING TRANSACTION ID-                
+                          
+0000000095706092010001POS TERM  Purchase at Swift, Wolf and Goldner                                                                 0000004824D800000000Swift, Wolf and Goldner                           Keeblerborough                                    31923-450389313693518947832022-06-10 19:27:53.000000                   
+INVALID CARD NUMBER FOR XREF
+CARD NUMBER                  COULD NOT BE VERIFIED. SKIPPING TRANSACTION ID-                
+                           
+0000000099965527010001POS TERM  Purchase at Jaskolski-Rolfson                                                                       0000005552B800000000Jaskolski-Rolfson                                 Lake Arjuntown                                    90924-295109279871086362322022-06-10 19:27:53.000000                  
+INVALID CARD NUMBER FOR XREF
+CARD NUMBER                  COULD NOT BE VERIFIED. SKIPPING TRANSACTION ID-                
+                            
+0000000100915314010001POS TERM  Purchase at Gislason and Daughters                                                                  0000003562B800000000Gislason and Daughters                            Torphyville                                       09737     98055834089965882022-06-10 19:27:53.000000                 
+INVALID CARD NUMBER FOR XREF
+CARD NUMBER                  COULD NOT BE VERIFIED. SKIPPING TRANSACTION ID-                
+                             
+0000000107748365010001POS TERM  Purchase at Waelchi and Daughters                                                                   0000002740{800000000Waelchi and Daughters                             Dickensborough                                    86052-115470941427510555512022-06-10 19:27:53.000000                
+INVALID CARD NUMBER FOR XREF
+CARD NUMBER                  COULD NOT BE VERIFIED. SKIPPING TRANSACTION ID-                
+                              
+0000000108402349010001POS TERM  Purchase at Lynch-Bode                                                                              0000006330{800000000Lynch-Bode                                        New Cieloberg                                     85766     93491074758692142022-06-10 19:27:53.000000               
+INVALID CARD NUMBER FOR XREF
+CARD NUMBER                  COULD NOT BE VERIFIED. SKIPPING TRANSACTION ID-                
+                               
+0000000109340521010001POS TERM  Purchase at Runte and Sons                                                                          0000008405E800000000Runte and Sons                                    Lake Chesleyfurt                                  94215     73793356346611422022-06-10 19:27:53.000000              
+INVALID CARD NUMBER FOR XREF
+CARD NUMBER                  COULD NOT BE VERIFIED. SKIPPING TRANSACTION ID-                
+                                
+0000000109506921010001POS TERM  Purchase at Will, Frami and Lynch                                                                   0000007695E800000000Will, Frami and Lynch                             South Cadefort                                    47040-355068326760476980872022-06-10 19:27:53.000000             
+INVALID CARD NUMBER FOR XREF
+CARD NUMBER                  COULD NOT BE VERIFIED. SKIPPING TRANSACTION ID-                
+                                 
+0000000111054243010001POS TERM  Purchase at Pollich and Sons                                                                        0000009484D800000000Pollich and Sons                                  West Burdetteburgh                                51061-771067230004632077642022-06-10 19:27:53.000000            
+INVALID CARD NUMBER FOR XREF
+CARD NUMBER                  COULD NOT BE VERIFIED. SKIPPING TRANSACTION ID-                
+                                  
+0000000115716061010001POS TERM  Purchase at Bednar, Marvin and Kozey                                                                0000004012B800000000Bednar, Marvin and Kozey                          Port Marisolshire                                 89976-086729401393623004492022-06-10 19:27:53.000000           
+INVALID CARD NUMBER FOR XREF
+CARD NUMBER                  COULD NOT BE VERIFIED. SKIPPING TRANSACTION ID-                
+                                   
+0000000130111733010001POS TERM  Purchase at Rogahn Group                                                                            0000007773C800000000Rogahn Group                                      Keltonton                                         18842     06835861981715162022-06-10 19:27:53.000000          
+INVALID CARD NUMBER FOR XREF
+CARD NUMBER                  COULD NOT BE VERIFIED. SKIPPING TRANSACTION ID-                
+                                    
+0000000132831571030001OPERATOR  Return item at Boehm-Sanford                                                                        0000002153L800000000Boehm-Sanford                                     Winifredville                                     93238-716910140865652243502022-06-10 19:27:53.000000         
+INVALID CARD NUMBER FOR XREF
+CARD NUMBER                  COULD NOT BE VERIFIED. SKIPPING TRANSACTION ID-                
+                                     
+0000000137879630010001POS TERM  Purchase at Wiza-Langworth                                                                          0000000466F800000000Wiza-Langworth                                    South Jayson                                      83135     56711844785058442022-06-10 19:27:53.000000        
+INVALID CARD NUMBER FOR XREF
+CARD NUMBER                  COULD NOT BE VERIFIED. SKIPPING TRANSACTION ID-                
+                                      
+0000000139910093010001POS TERM  Purchase at Harris, Johnston and Harris                                                             0000005706F800000000Harris, Johnston and Harris                       New Aurelia                                       81068     72515081491888832022-06-10 19:27:53.000000       
+INVALID CARD NUMBER FOR XREF
+CARD NUMBER                  COULD NOT BE VERIFIED. SKIPPING TRANSACTION ID-                
+                                       
+0000000142315472010001POS TERM  Purchase at Kutch-Farrell                                                                           0000008436F800000000Kutch-Farrell                                     Letatown                                          39869-953728719682528124902022-06-10 19:27:53.000000      
+INVALID CARD NUMBER FOR XREF
+CARD NUMBER                  COULD NOT BE VERIFIED. SKIPPING TRANSACTION ID-                
+                                        
+0000000143386237010001POS TERM  Purchase at Blanda, Nienow and Hilpert                                                              0000005598H800000000Blanda, Nienow and Hilpert                        Leuschkestad                                      24074-551382625936024730762022-06-10 19:27:53.000000     
+INVALID CARD NUMBER FOR XREF
+CARD NUMBER                  COULD NOT BE VERIFIED. SKIPPING TRANSACTION ID-                
+                                         
+0000000148803688010001POS TERM  Purchase at Crist Inc                                                                               0000002034D800000000Crist Inc                                         Spencerchester                                    18577     65092303625538162022-06-10 19:27:53.000000    
+INVALID CARD NUMBER FOR XREF
+CARD NUMBER                  COULD NOT BE VERIFIED. SKIPPING TRANSACTION ID-                
+                                          
+0000000152467982010001POS TERM  Purchase at Kreiger and Sons                                                                        0000001683C800000000Kreiger and Sons                                  North Lue                                         30616-517627453037200020902022-06-10 19:27:53.000000   
+INVALID CARD NUMBER FOR XREF
+CARD NUMBER                  COULD NOT BE VERIFIED. SKIPPING TRANSACTION ID-                
+                                           
+0000000160469204010001POS TERM  Purchase at Greenfelder-Larson                                                                      0000008644D800000000Greenfelder-Larson                                New Mertie                                        06860     80405804103486802022-06-10 19:27:53.000000  
+INVALID CARD NUMBER FOR XREF
+CARD NUMBER                  COULD NOT BE VERIFIED. SKIPPING TRANSACTION ID-                
+                                            
+0000000166444519010001POS TERM  Purchase at Wyman, Feest and Moen                                                                   0000001832B800000000Wyman, Feest and Moen                             Haleyborough                                      83262-306890562979316640112022-06-10 19:27:53.000000 
+INVALID CARD NUMBER FOR XREF
+CARD NUMBER                  COULD NOT BE VERIFIED. SKIPPING TRANSACTION ID-                
+                                             
+0000000169879332010001POS TERM  Purchase at Buckridge, Fisher and Schroeder                                                         0000002560{800000000Buckridge, Fisher and Schroeder                   Port Kiraport                                     29568     67230004632077642022-06-10 19:27:53.000000
+INVALID CARD NUMBER FOR XREF
+CARD NUMBER                  COULD NOT BE VERIFIED. SKIPPING TRANSACTION ID-                
+                                              
+0000000173069364010001POS TERM  Purchase at Runte-Schmidt                                                                           0000009853C800000000Runte-Schmidt                                     Krajcikshire                                      03491-571685178669582060082022-06-10 19:27:53.00000
+INVALID CARD NUMBER FOR XREF
+CARD NUMBER                  COULD NOT BE VERIFIED. SKIPPING TRANSACTION ID-                
+0                                              
+0000000174748684010001POS TERM  Purchase at McLaughlin-Reichel                                                                      0000000199I800000000McLaughlin-Reichel                                Rippinville                                       32264-695267270551906160142022-06-10 19:27:53.0000
+INVALID CARD NUMBER FOR XREF
+CARD NUMBER                  COULD NOT BE VERIFIED. SKIPPING TRANSACTION ID-0               
+00                                              
+0000000183226769010001POS TERM  Purchase at Conroy and Daughters                                                                    0000009075E800000000Conroy and Daughters                              Greenholtborough                                  24059-870480405804103486802022-06-10 19:27:53.000
+INVALID CARD NUMBER FOR XREF
+CARD NUMBER rough            COULD NOT BE VERIFIED. SKIPPING TRANSACTION ID-00              
+000                                              
+0000000184933166010001POS TERM  Purchase at Walker LLC                                                                              0000009897G800000000Walker LLC                                        East Tavares                                      25508     72515081491888832022-06-10 19:27:53.00
+INVALID CARD NUMBER FOR XREF
+CARD NUMBER es               COULD NOT BE VERIFIED. SKIPPING TRANSACTION ID-000             
+0000                                              
+0000000187573156010001POS TERM  Purchase at Cruickshank and Daughters                                                               0000005797G800000000Cruickshank and Daughters                         Bobbieberg                                        45382     06835861981715162022-06-10 19:27:53.0
+INVALID CARD NUMBER FOR XREF
+CARD NUMBER g                COULD NOT BE VERIFIED. SKIPPING TRANSACTION ID-0000            
+00000                                              
+0000000189414937030001OPERATOR  Return item at Treutel-Douglas                                                                      0000003584M800000000Treutel-Douglas                                   Port Mittiestad                                   12880-018563492503316485092022-06-10 19:27:53.
+INVALID CARD NUMBER FOR XREF
+CARD NUMBER tiestad          COULD NOT BE VERIFIED. SKIPPING TRANSACTION ID-00000           
+000000                                              
+0000000191360674010001POS TERM  Purchase at Wyman, Breitenberg and Gusikowski                                                       0000008483C800000000Wyman, Breitenberg and Gusikowski                 Rosettaberg                                       51594-314727453037200020902022-06-10 19:27:53
+INVALID CARD NUMBER FOR XREF
+CARD NUMBER berg             COULD NOT BE VERIFIED. SKIPPING TRANSACTION ID-000000          
+.000000                                              
+0000000192039153030001OPERATOR  Return item at Smith-Upton                                                                          0000002430}800000000Smith-Upton                                       Vandervortburgh                                   15012-100770582672618377522022-06-10 19:27:5
+INVALID CARD NUMBER FOR XREF
+CARD NUMBER vortburgh        COULD NOT BE VERIFIED. SKIPPING TRANSACTION ID-.000000         
+3.000000                                              
+0000000194189303010001POS TERM  Purchase at Dickinson and Sons                                                                      0000000593C800000000Dickinson and Sons                                Port Hunter                                       93555-884367270551906160142022-06-10 19:27:
+INVALID CARD NUMBER FOR XREF
+CARD NUMBER Hunter           COULD NOT BE VERIFIED. SKIPPING TRANSACTION ID-3.000000        
+53.000000                                              
+0000000196728331030001OPERATOR  Return item at Hane and Sons                                                                        0000007447P800000000Hane and Sons                                     Erdmanberg                                        80151     74276848634232092022-06-10 19:27
+INVALID CARD NUMBER FOR XREF
+CARD NUMBER anberg           COULD NOT BE VERIFIED. SKIPPING TRANSACTION ID-53.000000       
+:53.000000                                              
+0000000198494663010001POS TERM  Purchase at Dietrich-Ledner                                                                         0000003857G800000000Dietrich-Ledner                                   Lilastad                                          79844-497627453037200020902022-06-10 19:2
+INVALID CARD NUMBER FOR XREF
+CARD NUMBER astad            COULD NOT BE VERIFIED. SKIPPING TRANSACTION ID-:53.000000      
+7:53.000000                                              
+0000000201032783010001POS TERM  Purchase at Heidenreich-Feil                                                                        0000003264D800000000Heidenreich-Feil                                  North Christybury                                 32759     40115008917773672022-06-10 19:
+INVALID CARD NUMBER FOR XREF
+CARD NUMBER rth Christybury  COULD NOT BE VERIFIED. SKIPPING TRANSACTION ID-7:53.000000     
+27:53.000000                                              
+0000000202217428010001POS TERM  Purchase at Simonis and Sons                                                                        0000002993C800000000Simonis and Sons                                  Joanieview                                        81755-548943852714766278192022-06-10 19
+INVALID CARD NUMBER FOR XREF
+CARD NUMBER oanieview        COULD NOT BE VERIFIED. SKIPPING TRANSACTION ID-27:53.000000    
+:27:53.000000                                              
+0000000202886897010001POS TERM  Purchase at Ryan-Homenick                                                                           0000001758H800000000Ryan-Homenick                                     North Franciscaside                               14400     28719682528124902022-06-10 1
+INVALID CARD NUMBER FOR XREF
+CARD NUMBER North Franciscas COULD NOT BE VERIFIED. SKIPPING TRANSACTION ID-:27:53.000000   
+9:27:53.000000                                              
+0000000203305494010001POS TERM  Purchase at Kunze, Koss and Erdman                                                                  0000004792B800000000Kunze, Koss and Erdman                            West Lempi                                        60316-462057873512288793392022-06-10 
+INVALID CARD NUMBER FOR XREF
+CARD NUMBER  West Lempi      COULD NOT BE VERIFIED. SKIPPING TRANSACTION ID-9:27:53.000000  
+19:27:53.000000                                              
+0000000204143988010001POS TERM  Purchase at Buckridge-Stiedemann                                                                    0000000763C800000000Buckridge-Stiedemann                              Kuvalishaven                                      15327     37662819841551542022-06-10
+INVALID CARD NUMBER FOR XREF
+CARD NUMBER   Kuvalishaven   COULD NOT BE VERIFIED. SKIPPING TRANSACTION ID-19:27:53.000000 
+ 19:27:53.000000                                              
+0000000211219588010001POS TERM  Purchase at Cummings, Nitzsche and Bosco                                                            0000005530{800000000Cummings, Nitzsche and Bosco                      Cordeliamouth                                     55811     67230004632077642022-06-1
+INVALID CARD NUMBER FOR XREF
+CARD NUMBER    Cordeliamouth COULD NOT BE VERIFIED. SKIPPING TRANSACTION ID- 19:27:53.000000
+0 19:27:53.000000                                              
+0000000218186931030001OPERATOR  Return item at Reichert and Daughters                                                               0000008351J800000000Reichert and Daughters                            Amaliafort                                        31060-917889313693518947832022-06-
+INVALID CARD NUMBER FOR XREF
+CARD NUMBER     Amaliafort   COULD NOT BE VERIFIED. SKIPPING TRANSACTION ID-0 19:27:53.00000
+10 19:27:53.000000                                              
+0000000220001505010001POS TERM  Purchase at Schmeler Group                                                                          0000009297G800000000Schmeler Group                                    New Kennediburgh                                  39202-238065092303625538162022-06
+INVALID CARD NUMBER FOR XREF
+CARD NUMBER      New Kennedi COULD NOT BE VERIFIED. SKIPPING TRANSACTION ID-10 19:27:53.0000
+-10 19:27:53.000000                                              
+0000000220745261010001POS TERM  Purchase at Swaniawski, Torphy and Bruen                                                            0000004956F800000000Swaniawski, Torphy and Bruen                      East Devenborough                                 70124     70266376150322772022-0
+INVALID CARD NUMBER FOR XREF
+CARD NUMBER       East Deven COULD NOT BE VERIFIED. SKIPPING TRANSACTION ID--10 19:27:53.000
+6-10 19:27:53.000000                                              
+0000000223138231010001POS TERM  Purchase at Prohaska, Grant and Hirthe                                                              0000008513C800000000Prohaska, Grant and Hirthe                        Kennyview                                         79664     95017337214298932022-
+INVALID CARD NUMBER FOR XREF
+CARD NUMBER        Kennyview COULD NOT BE VERIFIED. SKIPPING TRANSACTION ID-6-10 19:27:53.00
+06-10 19:27:53.000000                                              
+0000000224060323010001POS TERM  Purchase at Kunze and Sons                                                                          0000003437G800000000Kunze and Sons                                    Port Genoveva                                     96001     93491074758692142022
+INVALID CARD NUMBER FOR XREF
+CARD NUMBER         Port Gen COULD NOT BE VERIFIED. SKIPPING TRANSACTION ID-06-10 19:27:53.0
+-06-10 19:27:53.000000                                              
+0000000226849749030001OPERATOR  Return item at Smith, Cummings and Medhurst                                                         0000004289R800000000Smith, Cummings and Medhurst                      South Adriannaland                                54229-74596009619150674526202
+INVALID CARD NUMBER FOR XREF
+CARD NUMBER          South A COULD NOT BE VERIFIED. SKIPPING TRANSACTION ID--06-10 19:27:53.
+2-06-10 19:27:53.000000                                              
+0000000232640164010001POS TERM  Purchase at Blick LLC                                                                               0000001609I800000000Blick LLC                                         East Ali                                          23808     742768486342320920
+INVALID CARD NUMBER FOR XREF
+CARD NUMBER           East A COULD NOT BE VERIFIED. SKIPPING TRANSACTION ID-2-06-10 19:27:53
+22-06-10 19:27:53.000000                                              
+0000000238329981030001OPERATOR  Return item at Effertz, Ortiz and Gusikowski                                                        0000009303L800000000Effertz, Ortiz and Gusikowski                     Harrisonfurt                                      89418-499965092303625538162
+INVALID CARD NUMBER FOR XREF
+CARD NUMBER            Harri COULD NOT BE VERIFIED. SKIPPING TRANSACTION ID-22-06-10 19:27:5
+022-06-10 19:27:53.000000                                              
+0000000241121967030001OPERATOR  Return item at Kulas and Daughters                                                                  0000004455N800000000Kulas and Daughters                               Billybury                                         68626-49966832676047698087
+INVALID CARD NUMBER FOR XREF
+CARD NUMBER             Bill COULD NOT BE VERIFIED. SKIPPING TRANSACTION ID-022-06-10 19:27:
+2022-06-10 19:27:53.000000                                              
+0000000246307558010001POS TERM  Purchase at Jacobi and Sons                                                                         0000008167G800000000Jacobi and Sons                                   Lake Hoseaside                                    45822     744387098889753
+INVALID CARD NUMBER FOR XREF
+CARD NUMBER              Lak COULD NOT BE VERIFIED. SKIPPING TRANSACTION ID-2022-06-10 19:27
+02022-06-10 19:27:53.000000                                              
+0000000246312084010001POS TERM  Purchase at Weimann-Graham                                                                          0000008487G800000000Weimann-Graham                                    Thielburgh                                        41063-541229401393623004
+INVALID CARD NUMBER FOR XREF
+CARD NUMBER               Th COULD NOT BE VERIFIED. SKIPPING TRANSACTION ID-02022-06-10 19:2
+492022-06-10 19:27:53.000000                                              
+0000000246549911010001POS TERM  Purchase at Kulas, Reichert and O'Conner                                                            0000003395E800000000Kulas, Reichert and O'Conner                      Travishaven                                       59094-42835787351228879
+INVALID CARD NUMBER FOR XREF
+CARD NUMBER                T COULD NOT BE VERIFIED. SKIPPING TRANSACTION ID-492022-06-10 19:
+3392022-06-10 19:27:53.000000                                              
+0000000248557079010001POS TERM  Purchase at Strosin-Fadel                                                                           0000009050{800000000Strosin-Fadel                                     Krajcikmouth                                      25843     597511751661
+INVALID CARD NUMBER FOR XREF
+CARD NUMBER                  COULD NOT BE VERIFIED. SKIPPING TRANSACTION ID-3392022-06-10 19
+60772022-06-10 19:27:53.000000                                              
+0000000250062442010001POS TERM  Purchase at Willms, Abshire and Daugherty                                                           0000003469I800000000Willms, Abshire and Daugherty                     Shieldston                                        97909-123360096191506
+INVALID CARD NUMBER FOR XREF
+CARD NUMBER                  COULD NOT BE VERIFIED. SKIPPING TRANSACTION ID-60772022-06-10 1
+745262022-06-10 19:27:53.000000                                              
+0000000252891459010001POS TERM  Purchase at Nitzsche, Feil and Bergstrom                                                            0000009449I800000000Nitzsche, Feil and Bergstrom                      Carriebury                                        40432-25946723000463
+INVALID CARD NUMBER FOR XREF
+CARD NUMBER                  COULD NOT BE VERIFIED. SKIPPING TRANSACTION ID-745262022-06-10 
+2077642022-06-10 19:27:53.000000                                              
+0000000253579636010001POS TERM  Purchase at D'Amore-Batz                                                                            0000002575E800000000D'Amore-Batz                                      Collierview                                       97716     744387098
+INVALID CARD NUMBER FOR XREF
+CARD NUMBER                  COULD NOT BE VERIFIED. SKIPPING TRANSACTION ID-2077642022-06-10
+88975302022-06-10 19:27:53.000000                                              
+0000000253685514010001POS TERM  Purchase at Von-Schmeler                                                                            0000004963C800000000Von-Schmeler                                      Lake Maximillian                                  85711     45347841
+INVALID CARD NUMBER FOR XREF
+CARD NUMBER                  COULD NOT BE VERIFIED. SKIPPING TRANSACTION ID-88975302022-06-1
+027139512022-06-10 19:27:53.000000                                              
+0000000263663553010001POS TERM  Purchase at Wehner, Turcotte and Nikolaus                                                           0000005261A800000000Wehner, Turcotte and Nikolaus                     Fritschfort                                       75845-06886503535
+INVALID CARD NUMBER FOR XREF
+CARD NUMBER                  COULD NOT BE VERIFIED. SKIPPING TRANSACTION ID-027139512022-06-
+1817959922022-06-10 19:27:53.000000                                              
+0000000263926805010001POS TERM  Purchase at Batz-Gaylord                                                                            0000002103C800000000Batz-Gaylord                                      Beahanhaven                                       00022     098249
+INVALID CARD NUMBER FOR XREF
+CARD NUMBER                  COULD NOT BE VERIFIED. SKIPPING TRANSACTION ID-1817959922022-06
+62136297952022-06-10 19:27:53.000000                                              
+0000000265935610010001POS TERM  Purchase at Morar-Cartwright                                                                        0000004619I800000000Morar-Cartwright                                  Lake Sanfordmouth                                 93080-110774438
+INVALID CARD NUMBER FOR XREF
+CARD NUMBER                  COULD NOT BE VERIFIED. SKIPPING TRANSACTION ID-62136297952022-0
+709888975302022-06-10 19:27:53.000000                                              
+0000000272698228010001POS TERM  Purchase at Schultz-Morissette                                                                      0000004575E800000000Schultz-Morissette                                East Jakaylashire                                 84498-86093260
+INVALID CARD NUMBER FOR XREF
+CARD NUMBER                  COULD NOT BE VERIFIED. SKIPPING TRANSACTION ID-709888975302022-
+7636123375602022-06-10 19:27:53.000000                                              
+0000000273137276010001POS TERM  Purchase at Lowe-Blick                                                                              0000007642B800000000Lowe-Blick                                        Boyerchester                                      15468-8924650
+INVALID CARD NUMBER FOR XREF
+CARD NUMBER                  COULD NOT BE VERIFIED. SKIPPING TRANSACTION ID-7636123375602022
+35351817959922022-06-10 19:27:53.000000                                              
+0000000274427056030001OPERATOR  Return item at Gibson-Maggio                                                                        0000007630}800000000Gibson-Maggio                                     Port Genevieveberg                                92794-645709
+INVALID CARD NUMBER FOR XREF
+CARD NUMBER                  COULD NOT BE VERIFIED. SKIPPING TRANSACTION ID-3535181795992202
+238771932473302022-06-10 19:27:53.000000                                              
+0000000274596018010001POS TERM  Purchase at Renner LLC                                                                              0000000400{800000000Renner LLC                                        Sengerport                                        73531     5
+INVALID CARD NUMBER FOR XREF
+CARD NUMBER                  COULD NOT BE VERIFIED. SKIPPING TRANSACTION ID-2387719324733020
+4070998504798662022-06-10 19:27:53.000000                                              
+0000000277916619010001POS TERM  Purchase at Champlin and Sons                                                                       0000009968H800000000Champlin and Sons                                 North Dale                                        85808-4638
+INVALID CARD NUMBER FOR XREF
+CARD NUMBER                  COULD NOT BE VERIFIED. SKIPPING TRANSACTION ID-4070998504798662
+70941427510555512022-06-10 19:27:53.000000                                              
+0000000283702177010001POS TERM  Purchase at Bradtke-Considine                                                                       0000000899I800000000Bradtke-Considine                                 Geovannyville                                     39499-216
+INVALID CARD NUMBER FOR XREF
+CARD NUMBER                  COULD NOT BE VERIFIED. SKIPPING TRANSACTION ID-7094142751055551
+959751175166160772022-06-10 19:27:53.000000                                              
+0000000292939458010001POS TERM  Purchase at O'Hara, Ledner and Runte                                                                0000000495E800000000O'Hara, Ledner and Runte                          Port Fleta                                        42362-40
+INVALID CARD NUMBER FOR XREF
+CARD NUMBER unte             COULD NOT BE VERIFIED. SKIPPING TRANSACTION ID-9597511751661607
+3882625936024730762022-06-10 19:27:53.000000                                              
+0000000298764221010001POS TERM  Purchase at Zboncak, Kohler and Ziemann                                                             0000007061A800000000Zboncak, Kohler and Ziemann                       Gilesmouth                                        93998-8
+INVALID CARD NUMBER FOR XREF
+CARD NUMBER  Ziemann         COULD NOT BE VERIFIED. SKIPPING TRANSACTION ID-3882625936024730
+94674438709888975302022-06-10 19:27:53.000000                                              
+0000000298806396010001POS TERM  Purchase at Powlowski-Greenholt                                                                     0000009362B800000000Powlowski-Greenholt                               Naderfort                                         19262-
+INVALID CARD NUMBER FOR XREF
+CARD NUMBER t                COULD NOT BE VERIFIED. SKIPPING TRANSACTION ID-9467443870988897
+470670582672618377522022-06-10 19:27:53.000000                                              
+0000000307523903030001OPERATOR  Return item at Hamill, Sawayn and O'Conner                                                          0000005854M800000000Hamill, Sawayn and O'Conner                       Vonview                                           83262
+INVALID CARD NUMBER FOR XREF
+CARD NUMBER d O'Conner       COULD NOT BE VERIFIED. SKIPPING TRANSACTION ID-4706705826726183
+     57873512288793392022-06-10 19:27:53.000000                                              
+0000000312054308010001POS TERM  Purchase at Bogan LLC                                                                               0000007170{800000000Bogan LLC                                         Josiahhaven                                       5916
+INVALID CARD NUMBER FOR XREF
+CARD NUMBER                  COULD NOT BE VERIFIED. SKIPPING TRANSACTION ID-     57873512288
+7     73793356346611422022-06-10 19:27:53.000000                                              
+0000000312439873010001POS TERM  Purchase at Rowe and Daughters                                                                      0000007453C800000000Rowe and Daughters                                New Adriannamouth                                 891
+INVALID CARD NUMBER FOR XREF
+CARD NUMBER ers              COULD NOT BE VERIFIED. SKIPPING TRANSACTION ID-7     7379335634
+72-748674438709888975302022-06-10 19:27:53.000000                                              
+0000000312675172010001POS TERM  Purchase at Hermiston Inc                                                                           0000007287G800000000Hermiston Inc                                     Port Bennyburgh                                   34
+INVALID CARD NUMBER FOR XREF
+CARD NUMBER                  COULD NOT BE VERIFIED. SKIPPING TRANSACTION ID-72-7486744387098
+656     89313693518947832022-06-10 19:27:53.000000                                              
+0000000313527007010001POS TERM  Purchase at Ebert-Grimes                                                                            0000009482B800000000Ebert-Grimes                                      New Kelleyton                                     5
+INVALID CARD NUMBER FOR XREF
+CARD NUMBER                  COULD NOT BE VERIFIED. SKIPPING TRANSACTION ID-656     89313693
+1492-327281125458342397352022-06-10 19:27:53.000000                                              
+0000000325686503010001POS TERM  Purchase at Cruickshank-Marvin                                                                      0000005699I800000000Cruickshank-Marvin                                Russelshire                                       
+INVALID CARD NUMBER FOR XREF
+CARD NUMBER Marvin           COULD NOT BE VERIFIED. SKIPPING TRANSACTION ID-1492-32728112545
+66858     09238771932473302022-06-10 19:27:53.000000                                              
+0000000328781772010001POS TERM  Purchase at Hayes and Daughters                                                                     0000008594D800000000Hayes and Daughters                               Beahanville                                      
+INVALID CARD NUMBER FOR XREF
+CARD NUMBER aughters         COULD NOT BE VERIFIED. SKIPPING TRANSACTION ID-66858     092387
+ 08781     90562979316640112022-06-10 19:27:53.000000                                              
+0000000329446511010001POS TERM  Purchase at Ernser, Ward and Lehner                                                                 0000006675E800000000Ernser, Ward and Lehner                           Lake Rita                                       
+INVALID CARD NUMBER FOR XREF
+CARD NUMBER rd and Lehner    COULD NOT BE VERIFIED. SKIPPING TRANSACTION ID- 08781     90562
+  78140-947080405804103486802022-06-10 19:27:53.000000                                              
+0000000329724245010001POS TERM  Purchase at Reichel Group                                                                           0000000140{800000000Reichel Group                                     Port Romanfort                                 
+INVALID CARD NUMBER FOR XREF
+CARD NUMBER roup             COULD NOT BE VERIFIED. SKIPPING TRANSACTION ID-  78140-94708040
+   95843     05000244537657402022-06-10 19:27:53.000000                                              
+0000000338128146030001OPERATOR  Return item at Terry-Mertz                                                                          0000007429R800000000Terry-Mertz                                       Enidview                                      
+INVALID CARD NUMBER FOR XREF
+CARD NUMBER rtz              COULD NOT BE VERIFIED. SKIPPING TRANSACTION ID-   95843     050
+    31259     70941427510555512022-06-10 19:27:53.000000                                              
+0000000341155503010001POS TERM  Purchase at Parker-Erdman                                                                           0000009908H800000000Parker-Erdman                                     New Khalid                                   
+INVALID CARD NUMBER FOR XREF
+CARD NUMBER Erdman           COULD NOT BE VERIFIED. SKIPPING TRANSACTION ID-    31259     70
+     72240     85178669582060082022-06-10 19:27:53.000000                                              
+0000000341634875010001POS TERM  Purchase at Medhurst, Bogisich and Schmeler                                                         0000009978H800000000Medhurst, Bogisich and Schmeler                   Dickensport                                 
+INVALID CARD NUMBER FOR XREF
+CARD NUMBER st, Bogisich and COULD NOT BE VERIFIED. SKIPPING TRANSACTION ID-     72240     8
+      29931-931327608367971075652022-06-10 19:27:53.000000                                              
+0000000357518499030001OPERATOR  Return item at Willms-Beier                                                                         0000008523L800000000Willms-Beier                                      Nathanfurt                                 
+INVALID CARD NUMBER FOR XREF
+CARD NUMBER s-Beier          COULD NOT BE VERIFIED. SKIPPING TRANSACTION ID-      29931-9313
+       70715-733372515081491888832022-06-10 19:27:53.000000                                              
+0000000358543876010001POS TERM  Purchase at Zulauf Group                                                                            0000005527G800000000Zulauf Group                                      Schowalterland                            
+INVALID CARD NUMBER FOR XREF
+CARD NUMBER uf Group         COULD NOT BE VERIFIED. SKIPPING TRANSACTION ID-       70715-733
+        26981     59751175166160772022-06-10 19:27:53.000000                                              
+0000000361866674010001POS TERM  Purchase at Mayer and Daughters                                                                     0000004460{800000000Mayer and Daughters                               North Keeley                             
+INVALID CARD NUMBER FOR XREF
+CARD NUMBER er and Daughters COULD NOT BE VERIFIED. SKIPPING TRANSACTION ID-        26981   
+         40519     74276848634232092022-06-10 19:27:53.000000                                              
+0000000366513257010001POS TERM  Purchase at Klein, Buckridge and Johnson                                                            0000009655E800000000Klein, Buckridge and Johnson                      Shieldsbury                             
+INVALID CARD NUMBER FOR XREF
+CARD NUMBER ein, Buckridge a COULD NOT BE VERIFIED. SKIPPING TRANSACTION ID-         40519  
+          79412-946209279871086362322022-06-10 19:27:53.000000                                              
+0000000373973344010001POS TERM  Purchase at Wehner LLC                                                                              0000009583C800000000Wehner LLC                                        South Harmonmouth                      
+INVALID CARD NUMBER FOR XREF
+CARD NUMBER ehner LLC        COULD NOT BE VERIFIED. SKIPPING TRANSACTION ID-          79412-
+           92575     56711844785058442022-06-10 19:27:53.000000                                              
+0000000375247552010001POS TERM  Purchase at Guann Group                                                                             0000001151A800000000Guann Group                                       Port Grant                            
+INVALID CARD NUMBER FOR XREF
+CARD NUMBER Guann Group      COULD NOT BE VERIFIED. SKIPPING TRANSACTION ID-           92575
+            76360-645739991692463758852022-06-10 19:27:53.000000                                              
+0000000378710702030001OPERATOR  Return item at Wilderman, Koepp and Ledner                                                          0000003447P800000000Wilderman, Koepp and Ledner                       Wuckerthaven                         
+INVALID CARD NUMBER FOR XREF
+CARD NUMBER 0Wilderman, Koep COULD NOT BE VERIFIED. SKIPPING TRANSACTION ID-            7636
+             29965     73793356346611422022-06-10 19:27:53.000000                                              
+0000000379084859030001OPERATOR  Return item at Lebsack-Treutel                                                                      0000000752K800000000Lebsack-Treutel                                   Kennedyside                         
+INVALID CARD NUMBER FOR XREF
+CARD NUMBER 00Lebsack-Treute COULD NOT BE VERIFIED. SKIPPING TRANSACTION ID-             299
+              66077-146367230004632077642022-06-10 19:27:53.000000                                              
+0000000380632461010001POS TERM  Purchase at Beahan, Little and Sanford                                                              0000004283C800000000Beahan, Little and Sanford                        East Ebonyville                    
+INVALID CARD NUMBER FOR XREF
+CARD NUMBER 000Beahan, Littl COULD NOT BE VERIFIED. SKIPPING TRANSACTION ID-              66
+               17826-099948594526128770652022-06-10 19:27:53.000000                                              
+0000000382018782010001POS TERM  Purchase at Hackett-Kautzer                                                                         0000008849I800000000Hackett-Kautzer                                   East Cristopherfurt               
+INVALID CARD NUMBER FOR XREF
+CARD NUMBER 0000Hackett-Kaut COULD NOT BE VERIFIED. SKIPPING TRANSACTION ID-               1
+                10894-935856568305449812162022-06-10 19:27:53.000000                                              
+0000000382291356010001POS TERM  Purchase at Jacobi and Daughters                                                                    0000008607G800000000Jacobi and Daughters                              Carterland                       
+INVALID CARD NUMBER FOR XREF
+CARD NUMBER 00000Jacobi and  COULD NOT BE VERIFIED. SKIPPING TRANSACTION ID-                
+                 70592-564056711844785058442022-06-10 19:27:53.000000                                              
+0000000392772234010001POS TERM  Purchase at Williamson LLC                                                                          0000003516F800000000Williamson LLC                                    Runteville                      
+INVALID CARD NUMBER FOR XREF
+CARD NUMBER 000000Williamson COULD NOT BE VERIFIED. SKIPPING TRANSACTION ID-                
+                  18400-684543852714766278192022-06-10 19:27:53.000000                                              
+0000000397282953030001OPERATOR  Return item at Ankunding Group                                                                      0000003962K800000000Ankunding Group                                   Adrainton                      
+INVALID CARD NUMBER FOR XREF
+CARD NUMBER 0000000Ankunding COULD NOT BE VERIFIED. SKIPPING TRANSACTION ID-                
+                   59712-645128719682528124902022-06-10 19:27:53.000000                                              
+0000000399296572010001POS TERM  Purchase at McGlynn Inc                                                                             0000002547G800000000McGlynn Inc                                       New Berenice                  
+INVALID CARD NUMBER FOR XREF
+CARD NUMBER 00000000McGlynn  COULD NOT BE VERIFIED. SKIPPING TRANSACTION ID-                
+                    76608     60096191506745262022-06-10 19:27:53.000000                                              
+0000000400022505010001POS TERM  Purchase at Klocko LLC                                                                              0000003854D800000000Klocko LLC                                        Taniatown                    
+INVALID CARD NUMBER FOR XREF
+CARD NUMBER 800000000Klocko  COULD NOT BE VERIFIED. SKIPPING TRANSACTION ID-                
+                     25662     10140865652243502022-06-10 19:27:53.000000                                              
+0000000400762013010001POS TERM  Purchase at Will-Murazik                                                                            0000006170{800000000Will-Murazik                                      New Estefania               
+INVALID CARD NUMBER FOR XREF
+CARD NUMBER {800000000Will-M COULD NOT BE VERIFIED. SKIPPING TRANSACTION ID-                
+                      36903-335027608367971075652022-06-10 19:27:53.000000                                              
+0000000402032668030001OPERATOR  Return item at Torphy, Collins and Witting                                                          0000007566O800000000Torphy, Collins and Witting                       Lake Augusttown            
+INVALID CARD NUMBER FOR XREF
+CARD NUMBER 6O800000000Torph COULD NOT BE VERIFIED. SKIPPING TRANSACTION ID-                
+                       06644     37662819841551542022-06-10 19:27:53.000000                                              
+0000000407178785010001POS TERM  Purchase at Cole-Wyman                                                                              0000009497G800000000Cole-Wyman                                        Olenmouth                 
+INVALID CARD NUMBER FOR XREF
+CARD NUMBER 97G800000000Cole COULD NOT BE VERIFIED. SKIPPING TRANSACTION ID-                
+                        47296     39402460161414892022-06-10 19:27:53.000000                                              
+0000000407637739030001OPERATOR  Return item at Price LLC                                                                            0000005014M800000000Price LLC                                         New Annabell             
+INVALID CARD NUMBER FOR XREF
+CARD NUMBER 014M800000000Pri COULD NOT BE VERIFIED. SKIPPING TRANSACTION ID-                
+                         91216     59751175166160772022-06-10 19:27:53.000000                                              
+0000000412515011010001POS TERM  Purchase at Wehner-Ebert                                                                            0000002147G800000000Wehner-Ebert                                      Ednaville               
+INVALID CARD NUMBER FOR XREF
+CARD NUMBER 2147G800000000We COULD NOT BE VERIFIED. SKIPPING TRANSACTION ID-                
+                          70885     59751175166160772022-06-10 19:27:53.000000                                              
+0000000415671623010001POS TERM  Purchase at Kshlerin, Schulist and Oberbrunner                                                      0000000009I800000000Kshlerin, Schulist and Oberbrunner                Dallinmouth            
+INVALID CARD NUMBER FOR XREF
+CARD NUMBER 00009I800000000K COULD NOT BE VERIFIED. SKIPPING TRANSACTION ID-                
+                           19897-909715614091064916002022-06-10 19:27:53.000000                                              
+0000000416848414010001POS TERM  Purchase at Medhurst-Feeney                                                                         0000009952B800000000Medhurst-Feeney                                   New Terrance          
+INVALID CARD NUMBER FOR XREF
+CARD NUMBER 009952B800000000 COULD NOT BE VERIFIED. SKIPPING TRANSACTION ID-                
+                            87377     68326760476980872022-06-10 19:27:53.000000                                              
+0000000420768809010001POS TERM  Purchase at Bartell-Rempel                                                                          0000006749I800000000Bartell-Rempel                                    Alexanderport        
+INVALID CARD NUMBER FOR XREF
+CARD NUMBER 0006749I80000000 COULD NOT BE VERIFIED. SKIPPING TRANSACTION ID-                
+                             08405     70582672618377522022-06-10 19:27:53.000000                                              
+0000000424689871010001POS TERM  Purchase at Rempel and Daughters                                                                    0000006481A800000000Rempel and Daughters                              Aliyachester        
+INVALID CARD NUMBER FOR XREF
+CARD NUMBER 00006481A8000000 COULD NOT BE VERIFIED. SKIPPING TRANSACTION ID-                
+                              08642     57873512288793392022-06-10 19:27:53.000000                                              
+0000000429557611010001POS TERM  Purchase at Pagac, Funk and Kiehn                                                                   0000005456F800000000Pagac, Funk and Kiehn                             Krajcikshire       
+INVALID CARD NUMBER FOR XREF
+CARD NUMBER 000005456F800000 COULD NOT BE VERIFIED. SKIPPING TRANSACTION ID-                
+                               32088-094009824962136297952022-06-10 19:27:53.000000                                              
+0000000432231260030001OPERATOR  Return item at Schuster-Bashirian                                                                   0000009627P800000000Schuster-Bashirian                                New Gageton       
+INVALID CARD NUMBER FOR XREF
+CARD NUMBER 0000009627P80000 COULD NOT BE VERIFIED. SKIPPING TRANSACTION ID-                
+                                47405-236282625936024730762022-06-10 19:27:53.000000                                              
+0000000433607101010001POS TERM  Purchase at VonRueden Inc                                                                           0000008512B800000000VonRueden Inc                                     Lake Gailland    
+INVALID CARD NUMBER FOR XREF
+CARD NUMBER  0000008512B8000 COULD NOT BE VERIFIED. SKIPPING TRANSACTION ID-                
+                                 82720-305595017337214298932022-06-10 19:27:53.000000                                              
+0000000434343718010001POS TERM  Purchase at Vandervort-McClure                                                                      0000007932B800000000Vandervort-McClure                                Kaydenborough   
+INVALID CARD NUMBER FOR XREF
+CARD NUMBER   0000007932B800 COULD NOT BE VERIFIED. SKIPPING TRANSACTION ID-                
+                                  73288-415168326760476980872022-06-10 19:27:53.000000                                              
+0000000435144487010001POS TERM  Purchase at Pacocha, Goyette and Leuschke                                                           0000004088H800000000Pacocha, Goyette and Leuschke                     Gutkowskiport  
+INVALID CARD NUMBER FOR XREF
+CARD NUMBER    0000004088H80 COULD NOT BE VERIFIED. SKIPPING TRANSACTION ID-                
+                                   64919-495381125458342397352022-06-10 19:27:53.000000                                              
+0000000445507761010001POS TERM  Purchase at Rice, Luettgen and Aufderhar                                                            0000001293C800000000Rice, Luettgen and Aufderhar                      O'Reillycheste
+INVALID CARD NUMBER FOR XREF
+CARD NUMBER     0000001293C8 COULD NOT BE VERIFIED. SKIPPING TRANSACTION ID-                
+r                                   75844     39402460161414892022-06-10 19:27:53.000000                                              
+0000000446945803010001POS TERM  Purchase at Yost and Daughters                                                                      0000002412B800000000Yost and Daughters                                Lake Manley  
+INVALID CARD NUMBER FOR XREF
+CARD NUMBER      0000002412B COULD NOT BE VERIFIED. SKIPPING TRANSACTION ID-r               
+                                     52896-044839402460161414892022-06-10 19:27:53.000000                                              
+0000000450622695010001POS TERM  Purchase at Schmitt, Kohler and Skiles                                                              0000000283C800000000Schmitt, Kohler and Skiles                        Farrellhaven
+INVALID CARD NUMBER FOR XREF
+CARD NUMBER       0000000283 COULD NOT BE VERIFIED. SKIPPING TRANSACTION ID-                
+                                      00796     29880913530943122022-06-10 19:27:53.000000                                              
+0000000458331136010001POS TERM  Purchase at Howe, Rippin and Watsica                                                                0000004371A800000000Howe, Rippin and Watsica                          West Kianac
+INVALID CARD NUMBER FOR XREF
+CARD NUMBER        000000437 COULD NOT BE VERIFIED. SKIPPING TRANSACTION ID-                
+hester                                 75201     29880913530943122022-06-10 19:27:53.000000                                              
+0000000462765346010001POS TERM  Purchase at Marquardt, Ward and Brekke                                                              0000005871A800000000Marquardt, Ward and Brekke                        Lake Natal
+INVALID CARD NUMBER FOR XREF
+CARD NUMBER         00000058 COULD NOT BE VERIFIED. SKIPPING TRANSACTION ID-hester          
+iastad                                  61706-791509824962136297952022-06-10 19:27:53.000000                                              
+0000000474475283010001POS TERM  Purchase at Pouros Inc                                                                              0000001746F800000000Pouros Inc                                        East Jera
+INVALID CARD NUMBER FOR XREF
+CARD NUMBER          0000001 COULD NOT BE VERIFIED. SKIPPING TRANSACTION ID-iastad          
+ld                                       35802     54070998504798662022-06-10 19:27:53.000000                                              
+0000000475609951010001POS TERM  Purchase at Predovic-Deckow                                                                         0000009138H800000000Predovic-Deckow                                   West Gun
+INVALID CARD NUMBER FOR XREF
+CARD NUMBER           000000 COULD NOT BE VERIFIED. SKIPPING TRANSACTION ID-ld              
+nar                                       46493-944356568305449812162022-06-10 19:27:53.000000                                              
+0000000475746885010001POS TERM  Purchase at Adams-Watsica                                                                           0000009674D800000000Adams-Watsica                                     Ratkemo
+INVALID CARD NUMBER FOR XREF
+CARD NUMBER            00000 COULD NOT BE VERIFIED. SKIPPING TRANSACTION ID-nar             
+uth                                        55474-037305000244537657402022-06-10 19:27:53.000000                                              
+0000000482016448010001POS TERM  Purchase at Becker Group                                                                            0000003100{800000000Becker Group                                      Sanfor
+INVALID CARD NUMBER FOR XREF
+CARD NUMBER             0000 COULD NOT BE VERIFIED. SKIPPING TRANSACTION ID-uth             
+dhaven                                      50166     27608367971075652022-06-10 19:27:53.000000                                              
+0000000482116790010001POS TERM  Purchase at Erdman-Cartwright                                                                       0000008201A800000000Erdman-Cartwright                                 Lake 
+INVALID CARD NUMBER FOR XREF
+CARD NUMBER              000 COULD NOT BE VERIFIED. SKIPPING TRANSACTION ID-dhaven          
+Lavonne                                      06930     43852714766278192022-06-10 19:27:53.000000                                              
+0000000486159054010001POS TERM  Purchase at Christiansen-Jacobi                                                                     0000003198H800000000Christiansen-Jacobi                               West
+INVALID CARD NUMBER FOR XREF
+CARD NUMBER               00 COULD NOT BE VERIFIED. SKIPPING TRANSACTION ID-Lavonne         
+ Conor                                        53124     06835861981715162022-06-10 19:27:53.000000                                              
+0000000490043047010001POS TERM  Purchase at Yost-Kertzmann                                                                          0000005848H800000000Yost-Kertzmann                                    Lak
+INVALID CARD NUMBER FOR XREF
+CARD NUMBER                0 COULD NOT BE VERIFIED. SKIPPING TRANSACTION ID- Conor          
+e Josh                                         59545     54070998504798662022-06-10 19:27:53.000000                                              
+0000000496711357010001POS TERM  Purchase at Koepp-Wiegand                                                                           0000001619I800000000Koepp-Wiegand                                     Cr
+INVALID CARD NUMBER FOR XREF
+CARD NUMBER                  COULD NOT BE VERIFIED. SKIPPING TRANSACTION ID-e Josh          
+istianstad                                      23187-032927608367971075652022-06-10 19:27:53.000000                                              
+0000000497995808010001POS TERM  Purchase at Beier and Daughters                                                                     0000006490{800000000Beier and Daughters                               N
+INVALID CARD NUMBER FOR XREF
+CARD NUMBER                  COULD NOT BE VERIFIED. SKIPPING TRANSACTION ID-istianstad      
+orbertstad                                       48162-533195017337214298932022-06-10 19:27:53.000000                                              
+0000000498548061010001POS TERM  Purchase at Bernier and Daughters                                                                   0000002090{800000000Bernier and Daughters                             
+INVALID CARD NUMBER FOR XREF
+CARD NUMBER                  COULD NOT BE VERIFIED. SKIPPING TRANSACTION ID-orbertstad      
+Lake Rosefurt                                     83724-552967270551906160142022-06-10 19:27:53.000000                                              
+0000000498615524030001OPERATOR  Return item at Powlowski LLC                                                                        0000009070}800000000Powlowski LLC                                    
+INVALID CARD NUMBER FOR XREF
+CARD NUMBER                  COULD NOT BE VERIFIED. SKIPPING TRANSACTION ID-Lake Rosefurt   
+ New Aprilstad                                     57040-549390562979316640112022-06-10 19:27:53.000000                                              
+0000000498857207010001POS TERM  Purchase at Friesen, Murphy and Beier                                                               0000002934D800000000Friesen, Murphy and Beier                       
+INVALID CARD NUMBER FOR XREF
+CARD NUMBER                  COULD NOT BE VERIFIED. SKIPPING TRANSACTION ID- New Aprilstad  
+  Dallasberg                                        02275     32607636123375602022-06-10 19:27:53.000000                                              
+0000000499424514010001POS TERM  Purchase at Schumm-Stamm                                                                            0000009525E800000000Schumm-Stamm                                   
+INVALID CARD NUMBER FOR XREF
+CARD NUMBER                  COULD NOT BE VERIFIED. SKIPPING TRANSACTION ID-  Dallasberg    
+   Imogeneburgh                                      12605     45347841027139512022-06-10 19:27:53.000000                                              
+0000000500479019010001POS TERM  Purchase at Hilpert, Purdy and Kilback                                                              0000006549I800000000Hilpert, Purdy and Kilback                    
+INVALID CARD NUMBER FOR XREF
+CARD NUMBER                  COULD NOT BE VERIFIED. SKIPPING TRANSACTION ID-   Imogeneburgh 
+    Schummshire                                       49771-261610140865652243502022-06-10 19:27:53.000000                                              
+0000000500885895030001OPERATOR  Return item at Klein-Stark                                                                          0000005798Q800000000Klein-Stark                                  
+INVALID CARD NUMBER FOR XREF
+CARD NUMBER                  COULD NOT BE VERIFIED. SKIPPING TRANSACTION ID-    Schummshire 
+     West Arlo                                         35478     48594526128770652022-06-10 19:27:53.000000                                              
+0000000502617711010001POS TERM  Purchase at Klocko LLC                                                                              0000009551A800000000Klocko LLC                                  
+INVALID CARD NUMBER FOR XREF
+CARD NUMBER                  COULD NOT BE VERIFIED. SKIPPING TRANSACTION ID-     West Arlo  
+      Winonaland                                        07626     48594526128770652022-06-10 19:27:53.000000                                              
+0000000503557384010001POS TERM  Purchase at Casper Group                                                                            0000000814D800000000Casper Group                               
+INVALID CARD NUMBER FOR XREF
+CARD NUMBER                  COULD NOT BE VERIFIED. SKIPPING TRANSACTION ID-      Winonaland
+       Millsborough                                      57690     96802941546036972022-06-10 19:27:53.000000                                              
+0000000504099546010001POS TERM  Purchase at Jewess, Sauer and Runolfsson                                                            0000006551A800000000Jewess, Sauer and Runolfsson              
+INVALID CARD NUMBER FOR XREF
+CARD NUMBER                  COULD NOT BE VERIFIED. SKIPPING TRANSACTION ID-       Millsboro
+        Parkermouth                                       00391     09238771932473302022-06-10 19:27:53.000000                                              
+0000000508429766010001POS TERM  Purchase at Kassulke, Reynolds and Runolfsson                                                       0000005341A800000000Kassulke, Reynolds and Runolfsson        
+INVALID CARD NUMBER FOR XREF
+CARD NUMBER                  COULD NOT BE VERIFIED. SKIPPING TRANSACTION ID-        Parkermo
+         Seamuston                                         13633-315670941427510555512022-06-10 19:27:53.000000                                              
+0000000519771423010001POS TERM  Purchase at Herman, Swift and Nikolaus                                                              0000006700{800000000Herman, Swift and Nikolaus              
+INVALID CARD NUMBER FOR XREF
+CARD NUMBER                  COULD NOT BE VERIFIED. SKIPPING TRANSACTION ID-         Seamust
+          Durganport                                        31302     67230004632077642022-06-10 19:27:53.000000                                              
+0000000519935575010001POS TERM  Purchase at Gaylord, Kuhlman and Reichert                                                           0000001649I800000000Gaylord, Kuhlman and Reichert          
+INVALID CARD NUMBER FOR XREF
+CARD NUMBER                  COULD NOT BE VERIFIED. SKIPPING TRANSACTION ID-          Durgan
+           West Reillymouth                                  05765     09238771932473302022-06-10 19:27:53.000000                                              
+0000000522130011010001POS TERM  Purchase at D'Amore, Conroy and Wilkinson                                                           0000006994D800000000D'Amore, Conroy and Wilkinson         
+INVALID CARD NUMBER FOR XREF
+CARD NUMBER                  COULD NOT BE VERIFIED. SKIPPING TRANSACTION ID-           West 
+            East Larissatown                                  12025-536272515081491888832022-06-10 19:27:53.000000                                              
+0000000523110055010001POS TERM  Purchase at Purdy-King                                                                              0000007368H800000000Purdy-King                           
+INVALID CARD NUMBER FOR XREF
+CARD NUMBER                  COULD NOT BE VERIFIED. SKIPPING TRANSACTION ID-            East
+             Port Maximusshire                                 95835     73793356346611422022-06-10 19:27:53.000000                                              
+0000000528007115030001OPERATOR  Return item at Trantow-Sipes                                                                        0000001131J800000000Trantow-Sipes                       
+INVALID CARD NUMBER FOR XREF
+CARD NUMBER                  COULD NOT BE VERIFIED. SKIPPING TRANSACTION ID-             Por
+              Reubentown                                        12694     56711844785058442022-06-10 19:27:53.000000                                              
+0000000532120892030001OPERATOR  Return item at Frami-Hyatt                                                                          0000000707P800000000Frami-Hyatt                        
+INVALID CARD NUMBER FOR XREF
+CARD NUMBER                  COULD NOT BE VERIFIED. SKIPPING TRANSACTION ID-              Re
+               Jamilside                                         14372-179096802941546036972022-06-10 19:27:53.000000                                              
+0000000539225404030001OPERATOR  Return item at Hamill, Blick and Kling                                                              0000003720}800000000Hamill, Blick and Kling           
+INVALID CARD NUMBER FOR XREF
+CARD NUMBER                  COULD NOT BE VERIFIED. SKIPPING TRANSACTION ID-               J
+                Sporerview                                        52731     80405804103486802022-06-10 19:27:53.000000                                              
+0000000540034453010001POS TERM  Purchase at Baumbach-Mohr                                                                           0000002024D800000000Baumbach-Mohr                    
+INVALID CARD NUMBER FOR XREF
+CARD NUMBER                  COULD NOT BE VERIFIED. SKIPPING TRANSACTION ID-                
+                 Kovacekhaven                                      88690-144268326760476980872022-06-10 19:27:53.000000                                              
+0000000540260014030001OPERATOR  Return item at McCullough-Gottlieb                                                                  0000008802K800000000McCullough-Gottlieb             
+INVALID CARD NUMBER FOR XREF
+CARD NUMBER                  COULD NOT BE VERIFIED. SKIPPING TRANSACTION ID-                
+                  Clarissaside                                      80982-407239991692463758852022-06-10 19:27:53.000000                                              
+0000000544248006010001POS TERM  Purchase at Mann Inc                                                                                0000006594D800000000Mann Inc                       
+INVALID CARD NUMBER FOR XREF
+CARD NUMBER                  COULD NOT BE VERIFIED. SKIPPING TRANSACTION ID-                
+                   Koeppton                                          40246-595715614091064916002022-06-10 19:27:53.000000                                              
+0000000547488622010001POS TERM  Purchase at Reichert, Kemmer and Funk                                                               0000004036F800000000Reichert, Kemmer and Funk     
+INVALID CARD NUMBER FOR XREF
+CARD NUMBER                  COULD NOT BE VERIFIED. SKIPPING TRANSACTION ID-                
+                    North Destinibury                                 84879     40115008917773672022-06-10 19:27:53.000000                                              
+0000000549364593010001POS TERM  Purchase at Waters, Considine and Borer                                                             0000001954D800000000Waters, Considine and Borer  
+INVALID CARD NUMBER FOR XREF
+CARD NUMBER                  COULD NOT BE VERIFIED. SKIPPING TRANSACTION ID-                
+                     Lake Lillianaville                                60590-496785178669582060082022-06-10 19:27:53.000000                                              
+0000000550089732030001OPERATOR  Return item at Sanford-Gleichner                                                                    0000005374M800000000Sanford-Gleichner           
+INVALID CARD NUMBER FOR XREF
+CARD NUMBER                  COULD NOT BE VERIFIED. SKIPPING TRANSACTION ID-                
+                      Dorisberg                                         29319     32607636123375602022-06-10 19:27:53.000000                                              
+0000000550860982010001POS TERM  Purchase at Bogan LLC                                                                               0000008502B800000000Bogan LLC                  
+INVALID CARD NUMBER FOR XREF
+CARD NUMBER                  COULD NOT BE VERIFIED. SKIPPING TRANSACTION ID-                
+                       Lilyberg                                          56494     63492503316485092022-06-10 19:27:53.000000                                              
+0000000554096178010001POS TERM  Purchase at Turner, Dickinson and Grant                                                             0000007223C800000000Turner, Dickinson and Gran
+INVALID CARD NUMBER FOR XREF
+CARD NUMBER                  COULD NOT BE VERIFIED. SKIPPING TRANSACTION ID-                
+t                       Lucianofort                                       91006-938165035351817959922022-06-10 19:27:53.000000                                              
+0000000555363230010001POS TERM  Purchase at Metz, Blanda and Homenick                                                               0000004849I800000000Metz, Blanda and Homenick
+INVALID CARD NUMBER FOR XREF
+CARD NUMBER                  COULD NOT BE VERIFIED. SKIPPING TRANSACTION ID-t               
+                         North Linwood                                     41398     96802941546036972022-06-10 19:27:53.000000                                              
+0000000561673599010001POS TERM  Purchase at Bergnaum and Sons                                                                       0000004305E800000000Bergnaum and Sons       
+INVALID CARD NUMBER FOR XREF
+CARD NUMBER                  COULD NOT BE VERIFIED. SKIPPING TRANSACTION ID-                
+                          Leuschkeberg                                      87213-540056568305449812162022-06-10 19:27:53.000000                                              
+0000000564257675010001POS TERM  Purchase at Jast LLC                                                                                0000006231A800000000Jast LLC               
+INVALID CARD NUMBER FOR XREF
+CARD NUMBER                  COULD NOT BE VERIFIED. SKIPPING TRANSACTION ID-                
+                           Lednermouth                                       82698     65035351817959922022-06-10 19:27:53.000000                                              
+0000000569807281030001OPERATOR  Return item at Kiehn, Russel and Schaefer                                                           0000009983L800000000Kiehn, Russel and Scha
+INVALID CARD NUMBER FOR XREF
+CARD NUMBER                  COULD NOT BE VERIFIED. SKIPPING TRANSACTION ID-                
+efer                        New Loren                                         41813     93491074758692142022-06-10 19:27:53.000000                                              
+0000000570013846010001POS TERM  Purchase at Parker, Pfannerstill and Donnelly                                                       0000003523C800000000Parker, Pfannerstill 
+INVALID CARD NUMBER FOR XREF
+CARD NUMBER                  COULD NOT BE VERIFIED. SKIPPING TRANSACTION ID-efer            
+and Donnelly                 Mohrport                                          18642-672693491074758692142022-06-10 19:27:53.000000                                              
+0000000570880433010001POS TERM  Purchase at Kuvalis-Leffler                                                                         0000001617G800000000Kuvalis-Leffler     
+INVALID CARD NUMBER FOR XREF
+CARD NUMBER                  COULD NOT BE VERIFIED. SKIPPING TRANSACTION ID-and Donnelly    
+                              East Tiffany                                      09856-174960096191506745262022-06-10 19:27:53.000000                                              
+0000000573732499010001POS TERM  Purchase at Ortiz, Langworth and Feeney                                                             0000002374D800000000Ortiz, Langworth an
+INVALID CARD NUMBER FOR XREF
+CARD NUMBER                  COULD NOT BE VERIFIED. SKIPPING TRANSACTION ID-                
+d Feeney                       New Deonte                                        32314     98055834089965882022-06-10 19:27:53.000000                                              
+0000000575834812010001POS TERM  Purchase at Ritchie and Sons                                                                        0000006898H800000000Ritchie and Sons  
+INVALID CARD NUMBER FOR XREF
+CARD NUMBER                  COULD NOT BE VERIFIED. SKIPPING TRANSACTION ID-d Feeney        
+                                O'Haraberg                                        45500-291173793356346611422022-06-10 19:27:53.000000                                              
+0000000576344938010001POS TERM  Purchase at Smith and Sons                                                                          0000004251A800000000Smith and Sons   
+INVALID CARD NUMBER FOR XREF
+CARD NUMBER                  COULD NOT BE VERIFIED. SKIPPING TRANSACTION ID-                
+                                 Lake Dallinfurt                                   26352-264927453037200020902022-06-10 19:27:53.000000                                              
+0000000577165878010001POS TERM  Purchase at Macejkovic-Mohr                                                                         0000006212B800000000Macejkovic-Mohr 
+INVALID CARD NUMBER FOR XREF
+CARD NUMBER                  COULD NOT BE VERIFIED. SKIPPING TRANSACTION ID-                
+                                  Trantowberg                                       59291     74276848634232092022-06-10 19:27:53.000000                                              
+0000000577826814030001OPERATOR  Return item at DuBuque, Wuckert and Mraz                                                            0000000478Q800000000DuBuque, Wucker
+INVALID CARD NUMBER FOR XREF
+CARD NUMBER                  COULD NOT BE VERIFIED. SKIPPING TRANSACTION ID-                
+t and Mraz                         South Lurline                                     37081     05000244537657402022-06-10 19:27:53.000000                                              
+0000000585883106010001POS TERM  Purchase at Heathcote Inc                                                                           0000004354D800000000Heathcote Inc 
+INVALID CARD NUMBER FOR XREF
+CARD NUMBER                  COULD NOT BE VERIFIED. SKIPPING TRANSACTION ID-t and Mraz      
+                                    Marlenemouth                                      72239-507160096191506745262022-06-10 19:27:53.000000                                              
+0000000588642606010001POS TERM  Purchase at Marks and Daughters                                                                     0000005688H800000000Marks and Dau
+INVALID CARD NUMBER FOR XREF
+CARD NUMBER                  COULD NOT BE VERIFIED. SKIPPING TRANSACTION ID-                
+ghters                               New Berryton                                      84059-047670582672618377522022-06-10 19:27:53.000000                                              
+0000000598262041010001POS TERM  Purchase at Terry-Rohan                                                                             0000000395E800000000Terry-Rohan 
+INVALID CARD NUMBER FOR XREF
+CARD NUMBER                  COULD NOT BE VERIFIED. SKIPPING TRANSACTION ID-ghters          
+                                      Rempelview                                        34789-459115614091064916002022-06-10 19:27:53.000000                                              
+0000000600564499010001POS TERM  Purchase at Schmeler, Crooks and Barton                                                             0000007363C800000000Schmeler, C
+INVALID CARD NUMBER FOR XREF
+CARD NUMBER                  COULD NOT BE VERIFIED. SKIPPING TRANSACTION ID-                
+rooks and Barton                       Hodkiewiczville                                   09147-969029880913530943122022-06-10 19:27:53.000000                                              
+0000000601274842010001POS TERM  Purchase at Yost, Hoppe and Heathcote                                                               0000007441A800000000Yost, Hopp
+INVALID CARD NUMBER FOR XREF
+CARD NUMBER                  COULD NOT BE VERIFIED. SKIPPING TRANSACTION ID-rooks and Barton
+e and Heathcote                         Heathermouth                                      15216-771872515081491888832022-06-10 19:27:53.000000                                              
+0000000601496057010001POS TERM  Purchase at Ortiz-Douglas                                                                           0000009002B800000000Ortiz-Dou
+INVALID CARD NUMBER FOR XREF
+CARD NUMBER                  COULD NOT BE VERIFIED. SKIPPING TRANSACTION ID-e and Heathcote 
+glas                                     Rosaleemouth                                      64903     65092303625538162022-06-10 19:27:53.000000                                              
+0000000603071214010001POS TERM  Purchase at Schinner-Feeney                                                                         0000001669I800000000Schinner
+INVALID CARD NUMBER FOR XREF
+CARD NUMBER                  COULD NOT BE VERIFIED. SKIPPING TRANSACTION ID-glas            
+-Feeney                                   North Wilfred                                     36776-939272515081491888832022-06-10 19:27:53.000000                                              
+0000000605048564010001POS TERM  Purchase at Schamberger, O'Reilly and Wintheiser                                                    0000000959I800000000Schambe
+INVALID CARD NUMBER FOR XREF
+CARD NUMBER intheiser        COULD NOT BE VERIFIED. SKIPPING TRANSACTION ID--Feeney         
+rger, O'Reilly and Wintheiser              West Bernadineland                                74526     89313693518947832022-06-10 19:27:53.000000                                              
+0000000606140907010001POS TERM  Purchase at Yost-Schaefer                                                                           0000005983C800000000Yost-S
+INVALID CARD NUMBER FOR XREF
+CARD NUMBER                  COULD NOT BE VERIFIED. SKIPPING TRANSACTION ID-rger, O'Reilly a
+chaefer                                     Barrowsfurt                                       88050     29401393623004492022-06-10 19:27:53.000000                                              
+0000000606716618010001POS TERM  Purchase at Barton, Schmidt and Hodkiewicz                                                          0000007156F800000000Barto
+INVALID CARD NUMBER FOR XREF
+CARD NUMBER ewicz            COULD NOT BE VERIFIED. SKIPPING TRANSACTION ID-chaefer         
+n, Schmidt and Hodkiewicz                    Sethtown                                          63152     09824962136297952022-06-10 19:27:53.000000                                              
+0000000606830191030001OPERATOR  Return item at Bogisich-O'Connell                                                                   0000000716O800000000Bogi
+INVALID CARD NUMBER FOR XREF
+CARD NUMBER                  COULD NOT BE VERIFIED. SKIPPING TRANSACTION ID-n, Schmidt and H
+sich-O'Connell                                New Bennie                                        00871     39402460161414892022-06-10 19:27:53.000000                                              
+0000000614267358030001OPERATOR  Return item at Gibson-Abbott                                                                        0000001328Q800000000Gib
+INVALID CARD NUMBER FOR XREF
+CARD NUMBER                  COULD NOT BE VERIFIED. SKIPPING TRANSACTION ID-sich-O'Connell  
+son-Abbott                                     New Kodyton                                       82751     11421676928789312022-06-10 19:27:53.000000                                              
+0000000618712102010001POS TERM  Purchase at Hahn-Lueilwitz                                                                          0000000211A800000000Ha
+INVALID CARD NUMBER FOR XREF
+CARD NUMBER                  COULD NOT BE VERIFIED. SKIPPING TRANSACTION ID-son-Abbott      
+hn-Lueilwitz                                    Deondreville                                      55366-229881125458342397352022-06-10 19:27:53.000000                                              
+0000000621178666010001POS TERM  Purchase at Orn-Dach                                                                                0000006392B800000000O
+INVALID CARD NUMBER FOR XREF
+CARD NUMBER                  COULD NOT BE VERIFIED. SKIPPING TRANSACTION ID-hn-Lueilwitz    
+rn-Dach                                          Maxineville                                       39263-839215614091064916002022-06-10 19:27:53.000000                                              
+0000000624335286010001POS TERM  Purchase at Crona, Turner and Hane                                                                  0000005984D800000000
+INVALID CARD NUMBER FOR XREF
+CARD NUMBER ne               COULD NOT BE VERIFIED. SKIPPING TRANSACTION ID-rn-Dach         
+Crona, Turner and Hane                            Glenton                                           32966-635996802941546036972022-06-10 19:27:53.000000                                              
+0000000627601011030001OPERATOR  Return item at Stokes Inc                                                                           0000005382K80000000
+INVALID CARD NUMBER FOR XREF
+CARD NUMBER                  COULD NOT BE VERIFIED. SKIPPING TRANSACTION ID-Crona, Turner an
+0Stokes Inc                                        Koeppfurt                                         91991     74438709888975302022-06-10 19:27:53.000000                                              
+0000000628524597010001POS TERM  Purchase at Wiegand-Weimann                                                                         0000002692B8000000
+INVALID CARD NUMBER FOR XREF
+CARD NUMBER                  COULD NOT BE VERIFIED. SKIPPING TRANSACTION ID-0Stokes Inc     
+00Wiegand-Weimann                                   East Arnomouth                                    21317     10140865652243502022-06-10 19:27:53.000000                                              
+0000000634329004010001POS TERM  Purchase at Durgan-Nader                                                                            0000000891A800000
+INVALID CARD NUMBER FOR XREF
+CARD NUMBER                  COULD NOT BE VERIFIED. SKIPPING TRANSACTION ID-00Wiegand-Weiman
+000Durgan-Nader                                      Robynmouth                                        39869     54070998504798662022-06-10 19:27:53.000000                                              
+0000000635121182010001POS TERM  Purchase at Douglas and Daughters                                                                   0000006295E80000
+INVALID CARD NUMBER FOR XREF
+CARD NUMBER hters            COULD NOT BE VERIFIED. SKIPPING TRANSACTION ID-000Durgan-Nader 
+0000Douglas and Daughters                             Yvettetown                                        03935     68326760476980872022-06-10 19:27:53.000000                                              
+0000000641694180010001POS TERM  Purchase at Schumm-Reinger                                                                          0000005542B8000
+INVALID CARD NUMBER FOR XREF
+CARD NUMBER                  COULD NOT BE VERIFIED. SKIPPING TRANSACTION ID-0000Douglas and 
+00000Schumm-Reinger                                    Antoniatown                                       52581     39991692463758852022-06-10 19:27:53.000000                                              
+0000000643758597010001POS TERM  Purchase at Bins Inc                                                                                0000007442B800
+INVALID CARD NUMBER FOR XREF
+CARD NUMBER                  COULD NOT BE VERIFIED. SKIPPING TRANSACTION ID-00000Schumm-Rein
+000000Bins Inc                                          Port Georgianaside                                24098-508270582672618377522022-06-10 19:27:53.000000                                              
+0000000647754915010001POS TERM  Purchase at Gerlach-Jaskolski                                                                       0000007185E80
+INVALID CARD NUMBER FOR XREF
+CARD NUMBER lski             COULD NOT BE VERIFIED. SKIPPING TRANSACTION ID-000000Bins Inc  
+0000000Gerlach-Jaskolski                                 New Kalistad                                      51103-793228719682528124902022-06-10 19:27:53.000000                                              
+0000000652713581010001POS TERM  Purchase at Pagac-Hackett                                                                           0000006335E8
+INVALID CARD NUMBER FOR XREF
+CARD NUMBER t                COULD NOT BE VERIFIED. SKIPPING TRANSACTION ID-0000000Gerlach-J
+00000000Pagac-Hackett                                     New Hans                                          35901     67270551906160142022-06-10 19:27:53.000000                                              
+0000000667157384010001POS TERM  Purchase at Stamm and Sons                                                                          0000009527G
+INVALID CARD NUMBER FOR XREF
+CARD NUMBER ons              COULD NOT BE VERIFIED. SKIPPING TRANSACTION ID-00000000Pagac-Ha
+800000000Stamm and Sons                                    Hayleybury                                        33611     56711844785058442022-06-10 19:27:53.000000                                              
+0000000669905307010001POS TERM  Purchase at Schneider and Daughters                                                                 0000004250
+INVALID CARD NUMBER FOR XREF
+CARD NUMBER and Daughters    COULD NOT BE VERIFIED. SKIPPING TRANSACTION ID-800000000Stamm a
+{800000000Schneider and Daughters                           Blandafurt                                        74767-710767270551906160142022-06-10 19:27:53.000000                                              
+0000000672061881030001OPERATOR  Return item at Rippin-Gibson                                                                        000000435
+INVALID CARD NUMBER FOR XREF
+CARD NUMBER -Gibson          COULD NOT BE VERIFIED. SKIPPING TRANSACTION ID-{800000000Schnei
+0}800000000Rippin-Gibson                                     Hansenstad                                        16980-878956568305449812162022-06-10 19:27:53.000000                                              
+0000000672573296030001OPERATOR  Return item at Veum-Treutel                                                                         00000071
+INVALID CARD NUMBER FOR XREF
+CARD NUMBER Treutel          COULD NOT BE VERIFIED. SKIPPING TRANSACTION ID-0}800000000Rippi
+06O800000000Veum-Treutel                                      Amelybury                                         60686     85178669582060082022-06-10 19:27:53.000000                                              
+0000000673250360010001POS TERM  Purchase at Ebert-Gleason                                                                           0000001
+INVALID CARD NUMBER FOR XREF
+CARD NUMBER leason           COULD NOT BE VERIFIED. SKIPPING TRANSACTION ID-06O800000000Veum
+910{800000000Ebert-Gleason                                     Altenwerthbury                                    89085     74276848634232092022-06-10 19:27:53.000000                                              
+0000000676149118010001POS TERM  Purchase at Sauer-Ruecker                                                                           000000
+INVALID CARD NUMBER FOR XREF
+CARD NUMBER Ruecker          COULD NOT BE VERIFIED. SKIPPING TRANSACTION ID-910{800000000Ebe
+6974D800000000Sauer-Ruecker                                     Port Nestor                                       24148-989443852714766278192022-06-10 19:27:53.000000                                              
+0000000685488982010001POS TERM  Purchase at Williamson Group                                                                        00000
+INVALID CARD NUMBER FOR XREF
+CARD NUMBER amson Group      COULD NOT BE VERIFIED. SKIPPING TRANSACTION ID-6974D800000000Sa
+00947G800000000Williamson Group                                  Lake Bradyport                                    32996     05000244537657402022-06-10 19:27:53.000000                                              
+0000000686167627010001POS TERM  Purchase at Gibson, Beahan and Reichert                                                             0000
+INVALID CARD NUMBER FOR XREF
+CARD NUMBER on, Beahan and R COULD NOT BE VERIFIED. SKIPPING TRANSACTION ID-00947G800000000W
+000814D800000000Gibson, Beahan and Reichert                       Maeveland                                         51385-603198055834089965882022-06-10 19:27:53.000000                                              
+0000000689276136010001POS TERM  Purchase at Bins Group                                                                              000
+INVALID CARD NUMBER FOR XREF
+CARD NUMBER s Group          COULD NOT BE VERIFIED. SKIPPING TRANSACTION ID-000814D800000000
+0001920{800000000Bins Group                                        North Anabellehaven                               61914-323290562979316640112022-06-10 19:27:53.000000                                              
+0000000700096853010001POS TERM  Purchase at Pollich Group                                                                           00
+INVALID CARD NUMBER FOR XREF
+CARD NUMBER llich Group      COULD NOT BE VERIFIED. SKIPPING TRANSACTION ID-0001920{80000000
+00003299I800000000Pollich Group                                     Nikolausburgh                                     88031     39402460161414892022-06-10 19:27:53.000000                                              
+0000000703553020010001POS TERM  Purchase at Gleason-Streich                                                                         0
+INVALID CARD NUMBER FOR XREF
+CARD NUMBER leason-Streich   COULD NOT BE VERIFIED. SKIPPING TRANSACTION ID-00003299I8000000
+000000770{800000000Gleason-Streich                                   New Huntermouth                                   60103-737027608367971075652022-06-10 19:27:53.000000                                              
+0000000717135758030001OPERATOR  Return item at Crona, Veum and D'Amore                                                              
+INVALID CARD NUMBER FOR XREF
+CARD NUMBER at Crona, Veum a COULD NOT BE VERIFIED. SKIPPING TRANSACTION ID-000000770{800000
+0000007624M800000000Crona, Veum and D'Amore                           South Nashland                                    13804-560809824962136297952022-06-10 19:27:53.000000                                              
+0000000727152111010001POS TERM  Purchase at Von, Klein and Cremin                                                                  
+INVALID CARD NUMBER FOR XREF
+CARD NUMBER  Von, Klein and  COULD NOT BE VERIFIED. SKIPPING TRANSACTION ID-0000007624M80000
+ 0000009835E800000000Von, Klein and Cremin                             Evansfurt                                         36814-904963492503316485092022-06-10 19:27:53.000000                                              
+0000000731515153030001OPERATOR  Return item at Gleichner, Mitchell and Schmidt                                                    
+INVALID CARD NUMBER FOR XREF
+CARD NUMBER m at Gleichner,  COULD NOT BE VERIFIED. SKIPPING TRANSACTION ID- 0000009835E8000
+  0000000259R800000000Gleichner, Mitchell and Schmidt                   North Vincent                                     89467-926398055834089965882022-06-10 19:27:53.000000                                              
+0000000734452614010001POS TERM  Purchase at Stokes-Mueller                                                                       
+INVALID CARD NUMBER FOR XREF
+CARD NUMBER at Stokes-Muelle COULD NOT BE VERIFIED. SKIPPING TRANSACTION ID-  0000000259R800
+   0000003582B800000000Stokes-Mueller                                    Ambroseland                                       19819-929845347841027139512022-06-10 19:27:53.000000                                              
+0000000735823935010001POS TERM  Purchase at Johnston and Daughters                                                              
+INVALID CARD NUMBER FOR XREF
+CARD NUMBER  at Johnston and COULD NOT BE VERIFIED. SKIPPING TRANSACTION ID-   0000003582B80
+    0000009101A800000000Johnston and Daughters                            Delaneymouth                                      49269-266754070998504798662022-06-10 19:27:53.000000                                              
+0000000741999667010001POS TERM  Purchase at Corkery, Boehm and Hudson                                                          
+INVALID CARD NUMBER FOR XREF
+CARD NUMBER e at Corkery, Bo COULD NOT BE VERIFIED. SKIPPING TRANSACTION ID-    0000009101A8
+     0000006434D800000000Corkery, Boehm and Hudson                         Walkermouth                                       83831     93491074758692142022-06-10 19:27:53.000000                                              
+0000000742447110010001POS TERM  Purchase at Hauck Inc                                                                         
+INVALID CARD NUMBER FOR XREF
+CARD NUMBER se at Hauck Inc  COULD NOT BE VERIFIED. SKIPPING TRANSACTION ID-     0000006434D
+      0000007467G800000000Hauck Inc                                         Estellville                                       11000     85178669582060082022-06-10 19:27:53.000000                                              
+0000000747646163030001OPERATOR  Return item at Watsica LLC                                                                   
+INVALID CARD NUMBER FOR XREF
+CARD NUMBER n item at Watsic COULD NOT BE VERIFIED. SKIPPING TRANSACTION ID-      0000007467
+       0000004999R800000000Watsica LLC                                       Durgantown                                        74690-618315614091064916002022-06-10 19:27:53.000000                                              
+0000000749066680010001POS TERM  Purchase at O'Reilly LLC                                                                    
+INVALID CARD NUMBER FOR XREF
+CARD NUMBER hase at O'Reilly COULD NOT BE VERIFIED. SKIPPING TRANSACTION ID-       000000499
+        0000008057G800000000O'Reilly LLC                                      Jerelport                                         39298-360565092303625538162022-06-10 19:27:53.000000                                              
+0000000749493129010001POS TERM  Purchase at Pollich-Kuhn                                                                   
+INVALID CARD NUMBER FOR XREF
+CARD NUMBER chase at Pollich COULD NOT BE VERIFIED. SKIPPING TRANSACTION ID-        00000080
+         0000000138H800000000Pollich-Kuhn                                      Kelliview                                         98624-679170582672618377522022-06-10 19:27:53.000000                                              
+0000000751145919010001POS TERM  Purchase at Rohan-Jacobson                                                                
+INVALID CARD NUMBER FOR XREF
+CARD NUMBER rchase at Rohan- COULD NOT BE VERIFIED. SKIPPING TRANSACTION ID-         0000000
+          0000001400{800000000Rohan-Jacobson                                    East Delmer                                       37476     95017337214298932022-06-10 19:27:53.000000                                              
+0000000751696292010001POS TERM  Purchase at Smith, Hansen and Waelchi                                                    
+INVALID CARD NUMBER FOR XREF
+CARD NUMBER urchase at Smith COULD NOT BE VERIFIED. SKIPPING TRANSACTION ID-          000000
+           0000006535E800000000Smith, Hansen and Waelchi                         Jerrodport                                        37182-009074276848634232092022-06-10 19:27:53.000000                                              
+0000000755736377010001POS TERM  Purchase at Torp-Stark                                                                  
+INVALID CARD NUMBER FOR XREF
+CARD NUMBER Purchase at Torp COULD NOT BE VERIFIED. SKIPPING TRANSACTION ID-           00000
+            0000009064D800000000Torp-Stark                                        North Edison                                      41040-709996802941546036972022-06-10 19:27:53.000000                                              
+0000000760577632010001POS TERM  Purchase at Kulas-Hayes                                                                
+INVALID CARD NUMBER FOR XREF
+CARD NUMBER  Purchase at Kul COULD NOT BE VERIFIED. SKIPPING TRANSACTION ID-            0000
+             0000007359I800000000Kulas-Hayes                                       Prohaskaview                                      38756     89313693518947832022-06-10 19:27:53.000000                                              
+0000000762269241010001POS TERM  Purchase at Kuvalis Group                                                             
+INVALID CARD NUMBER FOR XREF
+CARD NUMBER   Purchase at Ku COULD NOT BE VERIFIED. SKIPPING TRANSACTION ID-             000
+              0000009888H800000000Kuvalis Group                                     Lake Cierrashire                                  92525     39402460161414892022-06-10 19:27:53.000000                                              
+0000000767081090010001POS TERM  Purchase at Bergnaum, Effertz and Wilkinson                                          
+INVALID CARD NUMBER FOR XREF
+CARD NUMBER M  Purchase at B COULD NOT BE VERIFIED. SKIPPING TRANSACTION ID-              00
+               0000006711A800000000Bergnaum, Effertz and Wilkinson                   Lake Twila                                        39210-358111421676928789312022-06-10 19:27:53.000000                                              
+0000000767308626010001POS TERM  Purchase at Shields, DuBuque and Wyman                                              
+INVALID CARD NUMBER FOR XREF
+CARD NUMBER RM  Purchase at  COULD NOT BE VERIFIED. SKIPPING TRANSACTION ID-               0
+                0000008564D800000000Shields, DuBuque and Wyman                        South Christelle                                  94060-305011421676928789312022-06-10 19:27:53.000000                                              
+0000000767314476010001POS TERM  Purchase at Renner Inc                                                             
+INVALID CARD NUMBER FOR XREF
+CARD NUMBER ERM  Purchase at COULD NOT BE VERIFIED. SKIPPING TRANSACTION ID-                
+                 0000002731A800000000Renner Inc                                        Lednerberg                                        11838     09279871086362322022-06-10 19:27:53.000000                                              
+0000000768119840010001POS TERM  Purchase at Towne, Hickle and Orn                                                 
+INVALID CARD NUMBER FOR XREF
+CARD NUMBER TERM  Purchase a COULD NOT BE VERIFIED. SKIPPING TRANSACTION ID-                
+                  0000000654D800000000Towne, Hickle and Orn                             Toybury                                           15228     81125458342397352022-06-10 19:27:53.000000                                              
+0000000770707563010001POS TERM  Purchase at Leffler-Hilll                                                        
+INVALID CARD NUMBER FOR XREF
+CARD NUMBER  TERM  Purchase  COULD NOT BE VERIFIED. SKIPPING TRANSACTION ID-                
+                   0000003094D800000000Leffler-Hilll                                     Lake Samantha                                     94910     90562979316640112022-06-10 19:27:53.000000                                              
+0000000772421231010001POS TERM  Purchase at Pfeffer, Rogahn and Hessel                                          
+INVALID CARD NUMBER FOR XREF
+CARD NUMBER S TERM  Purchase COULD NOT BE VERIFIED. SKIPPING TRANSACTION ID-                
+                    0000004053C800000000Pfeffer, Rogahn and Hessel                        Christborough                                     21176-442043852714766278192022-06-10 19:27:53.000000                                              
+0000000776200014010001POS TERM  Purchase at Lebsack and Sons                                                   
+INVALID CARD NUMBER FOR XREF
+CARD NUMBER OS TERM  Purchas COULD NOT BE VERIFIED. SKIPPING TRANSACTION ID-                
+                     0000009852B800000000Lebsack and Sons                                  Otisbury                                          32545     96802941546036972022-06-10 19:27:53.000000                                              
+0000000778829157010001POS TERM  Purchase at Renner, Mertz and Ondricka                                        
+INVALID CARD NUMBER FOR XREF
+CARD NUMBER POS TERM  Purcha COULD NOT BE VERIFIED. SKIPPING TRANSACTION ID-                
+                      0000002705E800000000Renner, Mertz and Ondricka                        South Emeliatown                                  37065-208882625936024730762022-06-10 19:27:53.000000                                              
+0000000781205695010001POS TERM  Purchase at Beer, Goldner and Armstrong                                      
+INVALID CARD NUMBER FOR XREF
+CARD NUMBER 1POS TERM  Purch COULD NOT BE VERIFIED. SKIPPING TRANSACTION ID-                
+                       0000004896F800000000Beer, Goldner and Armstrong                       South Madelynnland                                21570     57873512288793392022-06-10 19:27:53.000000                                              
+0000000781512834010001POS TERM  Purchase at Koch-Pouros                                                     
+INVALID CARD NUMBER FOR XREF
+CARD NUMBER 01POS TERM  Purc COULD NOT BE VERIFIED. SKIPPING TRANSACTION ID-                
+                        0000003190{800000000Koch-Pouros                                       Daytonstad                                        13199-246348594526128770652022-06-10 19:27:53.000000                                              
+0000000784621975010001POS TERM  Purchase at Kunde-Howe                                                     
+INVALID CARD NUMBER FOR XREF
+CARD NUMBER 001POS TERM  Pur COULD NOT BE VERIFIED. SKIPPING TRANSACTION ID-                
+                         0000002272B800000000Kunde-Howe                                        New Darylberg                                     34409     39991692463758852022-06-10 19:27:53.000000                                              
+0000000793409700010001POS TERM  Purchase at Douglas Inc                                                   
+INVALID CARD NUMBER FOR XREF
+CARD NUMBER 0001POS TERM  Pu COULD NOT BE VERIFIED. SKIPPING TRANSACTION ID-                
+                          0000001686F800000000Douglas Inc                                       South Keyshawnton                                 15099     70266376150322772022-06-10 19:27:53.000000                                              
+0000000796832699010001POS TERM  Purchase at Schroeder, Bergnaum and Waters                               
+INVALID CARD NUMBER FOR XREF
+CARD NUMBER 10001POS TERM  P COULD NOT BE VERIFIED. SKIPPING TRANSACTION ID-                
+                           0000008039I800000000Schroeder, Bergnaum and Waters                    Jaskolskimouth                                    83332-835763492503316485092022-06-10 19:27:53.000000                                              
+0000000802663079010001POS TERM  Purchase at Zulauf-O'Keefe                                              
+INVALID CARD NUMBER FOR XREF
+CARD NUMBER 010001POS TERM   COULD NOT BE VERIFIED. SKIPPING TRANSACTION ID-                
+                            0000009751A800000000Zulauf-O'Keefe                                    Rauview                                           52467-235006835861981715162022-06-10 19:27:53.000000                                              
+0000000803014982010001POS TERM  Purchase at Effertz-Abbott                                             
+INVALID CARD NUMBER FOR XREF
+CARD NUMBER 2010001POS TERM  COULD NOT BE VERIFIED. SKIPPING TRANSACTION ID-                
+                             0000000535E800000000Effertz-Abbott                                    Claudiechester                                    95970-268328719682528124902022-06-10 19:27:53.000000                                              
+0000000806255008030001OPERATOR  Return item at Wisoky, Jacobs and Sanford                             
+INVALID CARD NUMBER FOR XREF
+CARD NUMBER 08030001OPERATOR COULD NOT BE VERIFIED. SKIPPING TRANSACTION ID-                
+                              0000004393L800000000Wisoky, Jacobs and Sanford                        New Alanaview                                     05488-319545347841027139512022-06-10 19:27:53.000000                                              
+0000000812607213030001OPERATOR  Return item at Volkman-Goodwin                                       
+INVALID CARD NUMBER FOR XREF
+CARD NUMBER 213030001OPERATO COULD NOT BE VERIFIED. SKIPPING TRANSACTION ID-                
+                               0000006417P800000000Volkman-Goodwin                                   Gulgowskifort                                     59834-680127608367971075652022-06-10 19:27:53.000000                                              
+0000000821287727010001POS TERM  Purchase at Russel LLC                                              
+INVALID CARD NUMBER FOR XREF
+CARD NUMBER 7727010001POS TE COULD NOT BE VERIFIED. SKIPPING TRANSACTION ID-                
+                                0000000349I800000000Russel LLC                                        New Sarah                                         49041     48594526128770652022-06-10 19:27:53.000000                                              
+0000000822135100010001POS TERM  Purchase at Larkin, Hills and Becker                               
+INVALID CARD NUMBER FOR XREF
+CARD NUMBER 35100010001POS T COULD NOT BE VERIFIED. SKIPPING TRANSACTION ID-                
+                                 0000007960{800000000Larkin, Hills and Becker                          Coleton                                           54392-107356711844785058442022-06-10 19:27:53.000000                                              
+0000000823157599010001POS TERM  Purchase at Miller, Hudson and Ziemann                            
+INVALID CARD NUMBER FOR XREF
+CARD NUMBER 157599010001POS  COULD NOT BE VERIFIED. SKIPPING TRANSACTION ID-                
+                                  0000001111A800000000Miller, Hudson and Ziemann                        West Jasmin                                       72736     93491074758692142022-06-10 19:27:53.000000                                              
+0000000824152956010001POS TERM  Purchase at Weissnat-Sanford                                     
+INVALID CARD NUMBER FOR XREF
+CARD NUMBER 4152956010001POS COULD NOT BE VERIFIED. SKIPPING TRANSACTION ID-                
+                                   0000005947G800000000Weissnat-Sanford                                  Schuppeton                                        25158-324209238771932473302022-06-10 19:27:53.000000                                              
+0000000828072981030001OPERATOR  Return item at Hayes Inc                                        
+INVALID CARD NUMBER FOR XREF
+CARD NUMBER 28072981030001OP COULD NOT BE VERIFIED. SKIPPING TRANSACTION ID-                
+                                    0000003622K800000000Hayes Inc                                         Dinoville                                         72795-650270266376150322772022-06-10 19:27:53.000000                                              
+0000000835855923030001OPERATOR  Return item at Pouros and Sons                                 
+INVALID CARD NUMBER FOR XREF
+CARD NUMBER 835855923030001O COULD NOT BE VERIFIED. SKIPPING TRANSACTION ID-                
+                                     0000000417P800000000Pouros and Sons                                   Kerlukechester                                    32347     54070998504798662022-06-10 19:27:53.000000                                              
+0000000838587312010001POS TERM  Purchase at Abbott-Gerlach                                    
+INVALID CARD NUMBER FOR XREF
+CARD NUMBER 0838587312010001 COULD NOT BE VERIFIED. SKIPPING TRANSACTION ID-                
+                                      0000002416F800000000Abbott-Gerlach                                    McClureburgh                                      95049     05000244537657402022-06-10 19:27:53.000000                                              
+0000000838796166030001OPERATOR  Return item at Bauch-Crooks                                  
+INVALID CARD NUMBER FOR XREF
+CARD NUMBER 0083879616603000 COULD NOT BE VERIFIED. SKIPPING TRANSACTION ID-                
+                                       0000004575N800000000Bauch-Crooks                                      Stokesberg                                        30306     43852714766278192022-06-10 19:27:53.000000                                              
+0000000840146978010001POS TERM  Purchase at Gutkowski-Bayer                                 
+INVALID CARD NUMBER FOR XREF
+CARD NUMBER 0008401469780100 COULD NOT BE VERIFIED. SKIPPING TRANSACTION ID-                
+                                        0000007022B800000000Gutkowski-Bayer                                   Baileyville                                       48332-191340115008917773672022-06-10 19:27:53.000000                                              
+0000000841555701010001POS TERM  Purchase at Kub, Gislason and Haraann                      
+INVALID CARD NUMBER FOR XREF
+CARD NUMBER 0000841555701010 COULD NOT BE VERIFIED. SKIPPING TRANSACTION ID-                
+                                         0000002815E800000000Kub, Gislason and Haraann                         Port Bryonfurt                                    16314-373129880913530943122022-06-10 19:27:53.000000                                              
+0000000845039454010001POS TERM  Purchase at Borer, Farrell and Doyle                      
+INVALID CARD NUMBER FOR XREF
+CARD NUMBER 0000084503945401 COULD NOT BE VERIFIED. SKIPPING TRANSACTION ID-                
+                                          0000000456F800000000Borer, Farrell and Doyle                          Evelineborough                                    36781     90562979316640112022-06-10 19:27:53.000000                                              
+0000000855260493030001OPERATOR  Return item at Cassin, Huel and Conroy                   
+INVALID CARD NUMBER FOR XREF
+CARD NUMBER 0000008552604930 COULD NOT BE VERIFIED. SKIPPING TRANSACTION ID-                
+                                           0000002709R800000000Cassin, Huel and Conroy                           East Kurtborough                                  83037     67270551906160142022-06-10 19:27:53.000000                                              
+0000000858238426010001POS TERM  Purchase at Thiel Group                                 
+INVALID CARD NUMBER FOR XREF
+CARD NUMBER 0000000858238426 COULD NOT BE VERIFIED. SKIPPING TRANSACTION ID-                
+                                            0000000806F800000000Thiel Group                                       New Martineberg                                   27981     32607636123375602022-06-10 19:27:53.000000                                              
+0000000858501945010001POS TERM  Purchase at Braun, Schulist and Kreiger                
+INVALID CARD NUMBER FOR XREF
+CARD NUMBER 
+000000085850194 COULD NOT BE VERIFIED. SKIPPING TRANSACTION ID-                
+                                             0000001986F800000000Braun, Schulist and Kreiger                       Port Tamiamouth                                   52536     82625936024730762022-06-10 19:27:53.000000                                              
+0000000865987685030001OPERATOR  Return item at Kovacek-Beatty                         
+INVALID CARD NUMBER FOR XREF
+CARD NUMBER  
+00000008659876 COULD NOT BE VERIFIED. SKIPPING TRANSACTION ID-                
+                                              0000003229R800000000Kovacek-Beatty                                    Cecilemouth                                       18917     29880913530943122022-06-10 19:27:53.000000                                              
+0000000869383367010001POS TERM  Purchase at Thompson-Streich                         
+INVALID CARD NUMBER FOR XREF
+CARD NUMBER   
+0000000869383 COULD NOT BE VERIFIED. SKIPPING TRANSACTION ID-                
+                                               0000007688H800000000Thompson-Streich                                  Port Estrella                                     21832-375129401393623004492022-06-10 19:27:53.000000                                              
+0000000873232405010001POS TERM  Purchase at Bins, Boehm and Casper                  
+INVALID CARD NUMBER FOR XREF
+CARD NUMBER    
+000000087323 COULD NOT BE VERIFIED. SKIPPING TRANSACTION ID-                
+                                                0000007209I800000000Bins, Boehm and Casper                            South Lon                                         87054     45347841027139512022-06-10 19:27:53.000000                                              
+0000000874953803010001POS TERM  Purchase at McLaughlin-Blick                       
+INVALID CARD NUMBER FOR XREF
+CARD NUMBER     
+00000008749 COULD NOT BE VERIFIED. SKIPPING TRANSACTION ID-                
+                                                 0000003994D800000000McLaughlin-Blick                                  Wintheisermouth                                   03064     10140865652243502022-06-10 19:27:53.000000                                              
+0000000882360848010001POS TERM  Purchase at Tromp-Kuhlman                         
+INVALID CARD NUMBER FOR XREF
+CARD NUMBER      
+0000000882 COULD NOT BE VERIFIED. SKIPPING TRANSACTION ID-                
+                                                  0000002983C800000000Tromp-Kuhlman                                     Jerdeshire                                        78699     09824962136297952022-06-10 19:27:53.000000                                              
+0000000884070277010001POS TERM  Purchase at Bayer-O'Reilly                       
+INVALID CARD NUMBER FOR XREF
+CARD NUMBER       
+000000088 COULD NOT BE VERIFIED. SKIPPING TRANSACTION ID-                
+                                                   0000001943C800000000Bayer-O'Reilly                                    Stammmouth                                        54961-549998055834089965882022-06-10 19:27:53.000000                                              
+0000000885437581010001POS TERM  Purchase at Marquardt-Deckow                    
+INVALID CARD NUMBER FOR XREF
+CARD NUMBER        
+00000008 COULD NOT BE VERIFIED. SKIPPING TRANSACTION ID-                
+                                                    0000008180{800000000Marquardt-Deckow                                  Schmittport                                       16465     70266376150322772022-06-10 19:27:53.000000                                              
+0000000887771179010001POS TERM  Purchase at Jakubowski and Sons                
+INVALID CARD NUMBER FOR XREF
+CARD NUMBER         
+0000000 COULD NOT BE VERIFIED. SKIPPING TRANSACTION ID-                
+                                                     0000002422B800000000Jakubowski and Sons                               Port Tyramouth                                    68202-779670266376150322772022-06-10 19:27:53.000000                                              
+0000000889986293010001POS TERM  Purchase at Littel-Jacobson                   
+INVALID CARD NUMBER FOR XREF
+CARD NUMBER          
+000000 COULD NOT BE VERIFIED. SKIPPING TRANSACTION ID-                
+                                                      0000009731A800000000Littel-Jacobson                                   Lestertown                                        36198     15614091064916002022-06-10 19:27:53.000000                                              
+0000000898285002010001POS TERM  Purchase at Gislason-Price                   
+INVALID CARD NUMBER FOR XREF
+CARD NUMBER           
+00000 COULD NOT BE VERIFIED. SKIPPING TRANSACTION ID-                
+                                                       0000009587G800000000Gislason-Price                                    North Maverickbury                                09515-726128719682528124902022-06-10 19:27:53.000000                                              
+0000000899241176010001POS TERM  Purchase at Beier, Larson and Schultz       
+INVALID CARD NUMBER FOR XREF
+CARD NUMBER            
+0000 COULD NOT BE VERIFIED. SKIPPING TRANSACTION ID-                
+                                                        0000004623C800000000Beier, Larson and Schultz                         North Gudrunville                                 59436-847029880913530943122022-06-10 19:27:53.000000                                              
+0000000900382063010001POS TERM  Purchase at Bechtelar Group                
+INVALID CARD NUMBER FOR XREF
+CARD NUMBER             
+000 COULD NOT BE VERIFIED. SKIPPING TRANSACTION ID-                
+                                                         0000000860{800000000Bechtelar Group                                   Mandybury                                         49970-737009279871086362322022-06-10 19:27:53.000000                                              
+0000000903281896010001POS TERM  Purchase at Schmitt, Mills and Yundt      
+INVALID CARD NUMBER FOR XREF
+CARD NUMBER              
+00 COULD NOT BE VERIFIED. SKIPPING TRANSACTION ID-                
+                                                          0000009325E800000000Schmitt, Mills and Yundt                          West Marlin                                       92662-116906835861981715162022-06-10 19:27:53.000000                                              
+0000000909001545010001POS TERM  Purchase at Crist Group                  
+INVALID CARD NUMBER FOR XREF
+CARD NUMBER               
+0 COULD NOT BE VERIFIED. SKIPPING TRANSACTION ID-                
+                                                           0000008933C800000000Crist Group                                       South Creola                                      20922-430356568305449812162022-06-10 19:27:53.000000                                              
+0000000909315074010001POS TERM  Purchase at Abbott and Sons             
+INVALID CARD NUMBER FOR XREF
+CARD NUMBER                
+ COULD NOT BE VERIFIED. SKIPPING TRANSACTION ID-                
+                                                            0000007592B800000000Abbott and Sons                                   East Cydney                                       03808-746840115008917773672022-06-10 19:27:53.000000                                              
+0000000910081354010001POS TERM  Purchase at Gerlach Group              
+INVALID CARD NUMBER FOR XREF
+CARD NUMBER                  COULD NOT BE VERIFIED. SKIPPING TRANSACTION ID-                
+                                                             0000001301A800000000Gerlach Group                                     Tannerburgh                                       30389-874170266376150322772022-06-10 19:27:53.000000                                              
+0000000925687557030001OPERATOR  Return item at Zboncak-Franecki       
+INVALID CARD NUMBER FOR XREF
+CARD NUMBER                  COULD NOT BE VERIFIED. SKIPPING TRANSACTION ID-                
+                                                              0000003729R800000000Zboncak-Franecki                                  Aldenport                                         24426-340106835861981715162022-06-10 19:27:53.000000                                              
+0000000926624843010001POS TERM  Purchase at Schowalter, Pagac and Wel
+INVALID CARD NUMBER FOR XREF
+CARD NUMBER                  COULD NOT BE VERIFIED. SKIPPING TRANSACTION ID-                
+ch                                                             0000006843C800000000Schowalter, Pagac and Welch                       West Isacton                                      46573-235540115008917773672022-06-10 19:27:53.000000                                              
+0000000929059536010001POS TERM  Purchase at Glover, Block and Huel  
+INVALID CARD NUMBER FOR XREF
+CARD NUMBER                  COULD NOT BE VERIFIED. SKIPPING TRANSACTION ID-ch              
+                                                                0000009201A800000000Glover, Block and Huel                            Lake Dasiabury                                    92661     85178669582060082022-06-10 19:27:53.000000                                              
+0000000934798061030001OPERATOR  Return item at Gottlieb, VonRueden 
+INVALID CARD NUMBER FOR XREF
+CARD NUMBER                  COULD NOT BE VERIFIED. SKIPPING TRANSACTION ID-                
+and Raynor                                                       0000002601J800000000Gottlieb, VonRueden and Raynor                    East Darryl                                       94703     95017337214298932022-06-10 19:27:53.000000                                              
+0000000934945079010001POS TERM  Purchase at Boyle, O'Conner and Go
+INVALID CARD NUMBER FOR XREF
+CARD NUMBER                  COULD NOT BE VERIFIED. SKIPPING TRANSACTION ID-and Raynor      
+rczany                                                            0000002224D800000000Boyle, O'Conner and Gorczany                      South Kirstin                                     23487     65035351817959922022-06-10 19:27:53.000000                                              
+0000000942960329010001POS TERM  Purchase at Bartoletti, Lehner an
+INVALID CARD NUMBER FOR XREF
+CARD NUMBER                  COULD NOT BE VERIFIED. SKIPPING TRANSACTION ID-rczany          
+d Johnston                                                         0000007116F800000000Bartoletti, Lehner and Johnston                   North Virginie                                    63690     29401393623004492022-06-10 19:27:53.000000                                              
+0000000943918566010001POS TERM  Purchase at Walker, Mohr and Wym
+INVALID CARD NUMBER FOR XREF
+CARD NUMBER                  COULD NOT BE VERIFIED. SKIPPING TRANSACTION ID-d Johnston      
+an                                                                  0000004377G800000000Walker, Mohr and Wyman                            Kamronville                                       93454     81125458342397352022-06-10 19:27:53.000000                                              
+0000000946277676010001POS TERM  Purchase at Kemmer, Wyman and O
+INVALID CARD NUMBER FOR XREF
+CARD NUMBER                  COULD NOT BE VERIFIED. SKIPPING TRANSACTION ID-an              
+ndricka                                                              0000002200{800000000Kemmer, Wyman and Ondricka                        Marcellechester                                   28632     37662819841551542022-06-10 19:27:53.000000                                              
+0000000956474921010001POS TERM  Purchase at Gottlieb, Turner a
+INVALID CARD NUMBER FOR XREF
+CARD NUMBER                  COULD NOT BE VERIFIED. SKIPPING TRANSACTION ID-ndricka         
+nd Ruecker                                                            0000002233C800000000Gottlieb, Turner and Ruecker                      Brettland                                         98831-658227453037200020902022-06-10 19:27:53.000000                                              
+0000000957695517010001POS TERM  Purchase at Schoen-Marvin    
+INVALID CARD NUMBER FOR XREF
+CARD NUMBER                  COULD NOT BE VERIFIED. SKIPPING TRANSACTION ID-nd Ruecker      
+                                                                       0000005732B800000000Schoen-Marvin                                     West Anastacio                                    10111-502609279871086362322022-06-10 19:27:53.000000                                              
+0000000957864065010001POS TERM  Purchase at Prohaska-Douglas
+INVALID CARD NUMBER FOR XREF
+CARD NUMBER                  COULD NOT BE VERIFIED. SKIPPING TRANSACTION ID-                
+                                                                        0000003146F800000000Prohaska-Douglas                                  North Leathahaven                                 92680-241837662819841551542022-06-10 19:27:53.000000                                              
+0000000961186055010001POS TERM  Purchase at Bartell-Fadel  
+INVALID CARD NUMBER FOR XREF
+CARD NUMBER                  COULD NOT BE VERIFIED. SKIPPING TRANSACTION ID-                
+                                                                         0000005483C800000000Bartell-Fadel                                     Lebsackchester                                    88382-653811421676928789312022-06-10 19:27:53.000000                                              
+0000000961714986010001POS TERM  Purchase at West and Sons 
+INVALID CARD NUMBER FOR XREF
+CARD NUMBER                  COULD NOT BE VERIFIED. SKIPPING TRANSACTION ID-                
+                                                                          0000006945E800000000West and Sons                                     Lawrencefort                                      06664-609039991692463758852022-06-10 19:27:53.000000                                              
+0000000971342087030001OPERATOR  Return item at Johnston I
+INVALID CARD NUMBER FOR XREF
+CARD NUMBER                  COULD NOT BE VERIFIED. SKIPPING TRANSACTION ID-                
+nc                                                                         0000008354M800000000Johnston Inc                                      Bergstromchester                                  69737     81125458342397352022-06-10 19:27:53.000000                                              
+0000000973907278010001POS TERM  Purchase at Klocko-Rice 
+INVALID CARD NUMBER FOR XREF
+CARD NUMBER                  COULD NOT BE VERIFIED. SKIPPING TRANSACTION ID-nc              
+                                                                            0000007841A800000000Klocko-Rice                                       Shayneville                                       50038-515463492503316485092022-06-10 19:27:53.000000                                              
+0000000974167587010001POS TERM  Purchase at Moore and S
+INVALID CARD NUMBER FOR XREF
+CARD NUMBER                  COULD NOT BE VERIFIED. SKIPPING TRANSACTION ID-                
+ons                                                                          0000004022B800000000Moore and Sons                                    Parkerchester                                     69137     59751175166160772022-06-10 19:27:53.000000                                              
+0000000976770816010001POS TERM  Purchase at Corkery-Ba
+INVALID CARD NUMBER FOR XREF
+CARD NUMBER                  COULD NOT BE VERIFIED. SKIPPING TRANSACTION ID-ons             
+rton                                                                          0000009174D800000000Corkery-Barton                                    North Walterchester                               08815-364982625936024730762022-06-10 19:27:53.000000                                              
+0000000982241353010001POS TERM  Purchase at Bins, Gor
+INVALID CARD NUMBER FOR XREF
+CARD NUMBER                  COULD NOT BE VERIFIED. SKIPPING TRANSACTION ID-rton            
+czany and Denesik                                                              0000007656F800000000Bins, Gorczany and Denesik                        Elveraville                                       52528     98055834089965882022-06-10 19:27:53.000000                                              
+0000000992103545010001POS TERM  Purchase at Dickens,
+INVALID CARD NUMBER FOR XREF
+CARD NUMBER                  COULD NOT BE VERIFIED. SKIPPING TRANSACTION ID-czany and Denesi
+ Bartoletti and Ferry                                                           0000006359I800000000Dickens, Bartoletti and Ferry                     Lesleyville                                       89308-847911421676928789312022-06-10 19:27:53.000000                                              
+0000000996722787010001POS TERM  Purchase at Kilback
+INVALID CARD NUMBER FOR XREF
+CARD NUMBER                  COULD NOT BE VERIFIED. SKIPPING TRANSACTION ID- Bartoletti and 
+ LLC                                                                             0000006032B800000000Kilback LLC                                       Cummeratamouth                                    53200-752932607636123375602022-06-10 19:27:53.000000                                              
+000000996722787010001POS TERM  Purchase at Kilback
+INVALID CARD NUMBER FOR XREF
+CARD NUMBER                  COULD NOT BE VERIFIED. SKIPPING TRANSACTION ID- LLC            
+INVALID CARD NUMBER FOR XREF
+CARD NUMBER                  COULD NOT BE VERIFIED. SKIPPING TRANSACTION ID- LLC            
+END OF EXECUTION OF PROGRAM CBTRN01C

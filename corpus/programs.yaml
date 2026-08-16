@@ -1,0 +1,123 @@
+# Corpus registry for CardDemo batch programs.
+#
+# Each entry declares everything needed to compile and run one program
+# outside z/OS. `inputs` become GnuCOBOL environment variables (the
+# ASSIGN TO name is the env var name). Indexed inputs are built from the
+# flat ASCII extracts by a generated loader before the run.
+#
+# Week 1 goal: every program listed here compiles and produces a
+# byte-stable golden output. Week 8 diffs Python translations against it.
+
+carddemo_root: vendor/carddemo
+
+datasets:
+  ACCTFILE:
+    flat: app/data/ASCII/acctdata.txt
+    reclen: 300
+    keylen: 11
+    organization: indexed
+  CUSTFILE:
+    flat: app/data/ASCII/custdata.txt
+    reclen: 500
+    keylen: 9
+    organization: indexed
+  CARDFILE:
+    flat: app/data/ASCII/carddata.txt
+    reclen: 150
+    keylen: 16
+    organization: indexed
+  XREFFILE:
+    flat: app/data/ASCII/cardxref.txt
+    reclen: 50
+    keylen: 16
+    organization: indexed
+  TCATBALF:
+    flat: app/data/ASCII/tcatbal.txt
+    reclen: 50
+    keylen: 17
+    organization: indexed
+  TRANFILE:
+    # Transaction master. Normally BUILT by CBTRN02C, not shipped as an
+    # extract. Bootstrap it empty for now -- see cobol/loaders note.
+    flat: app/data/ASCII/dailytran.txt
+    reclen: 350
+    keylen: 16
+    organization: indexed
+  DALYTRAN:
+    flat: app/data/ASCII/dailytran.txt
+    reclen: 350
+    keylen: 0
+    organization: sequential
+  DISCGRP:
+    flat: app/data/ASCII/discgrp.txt
+    reclen: 50
+    keylen: 16
+    organization: indexed
+
+programs:
+  - name: CBACT01C
+    source: app/cbl/CBACT01C.cbl
+    description: Read the account master and write flat, array, and variable-length extracts.
+    inputs:
+      ACCTFILE: ACCTFILE
+    outputs: [OUTFILE, ARRYFILE, VBRCFILE]
+    stubs: [COBDATFT, CEE3ABD]
+    status: green
+
+  - name: CBCUS01C
+    source: app/cbl/CBCUS01C.cbl
+    description: Read the customer master sequentially and display each record.
+    inputs:
+      CUSTFILE: CUSTFILE
+    outputs: []
+    stubs: [CEE3ABD]
+    status: green
+
+  - name: CBACT02C
+    source: app/cbl/CBACT02C.cbl
+    description: Read the card master sequentially.
+    inputs:
+      CARDFILE: CARDFILE
+    outputs: []
+    stubs: [CEE3ABD]
+    status: green
+
+  - name: CBACT03C
+    source: app/cbl/CBACT03C.cbl
+    description: Read the card cross-reference file sequentially.
+    inputs:
+      XREFFILE: XREFFILE
+    outputs: []
+    stubs: [CEE3ABD]
+    status: green
+
+  - name: CBTRN01C
+    source: app/cbl/CBTRN01C.cbl
+    description: Daily transaction validation against card xref, account, and customer.
+    inputs:
+      DALYTRAN: DALYTRAN
+      CUSTFILE: CUSTFILE
+      XREFFILE: XREFFILE
+      CARDFILE: CARDFILE
+      ACCTFILE: ACCTFILE
+      TRANFILE: TRANFILE
+    outputs: []
+    stubs: [CEE3ABD]
+    # WIP: opens TRANFILE as INPUT, but the transaction master is produced
+    # by CBTRN02C and has no shipped extract. Bootstrap it empty.
+    status: wip
+
+  - name: CBACT04C
+    source: app/cbl/CBACT04C.cbl
+    description: Interest calculator over transaction category balances. Richest business logic in the corpus.
+    inputs:
+      TCATBALF: TCATBALF
+      XREFFILE: XREFFILE
+      DISCGRP: DISCGRP
+      ACCTFILE: ACCTFILE
+    outputs: [TRANSACT]
+    stubs: [CEE3ABD]
+    # WIP: XREFFILE here declares an ALTERNATE RECORD KEY. The generic
+    # loader only builds the primary key, so OPEN returns status 39
+    # (file attribute mismatch). Fix: teach gen_loader.py alternate keys.
+    status: wip

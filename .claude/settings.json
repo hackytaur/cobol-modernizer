@@ -1,0 +1,34 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(make run:*)",
+      "Bash(make check)",
+      "Bash(make test)",
+      "Bash(make lint)",
+      "Bash(cobc:*)",
+      "Bash(python3 tools/*)",
+      "Bash(pytest:*)",
+      "Bash(git status)",
+      "Bash(git diff:*)",
+      "Bash(git log:*)",
+      "Bash(xxd:*)"
+    ],
+    "ask": [
+      "Bash(make run-all)",
+      "Bash(git commit:*)",
+      "Bash(git push:*)",
+      "Bash(pip install:*)",
+      "Bash(apt:*)",
+      "Bash(apt-get:*)",
+      "Bash(brew:*)"
+    ],
+    "deny": [
+      "Edit(vendor/**)",
+      "Write(vendor/**)",
+      "Edit(corpus/golden/**)",
+      "Write(corpus/golden/**)",
+      "Read(.env)",
+      "Bash(rm -rf:*)"
+    ]
+  }
+}
