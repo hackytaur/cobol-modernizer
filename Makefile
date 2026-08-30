@@ -16,6 +16,12 @@ run:        ## run one program, e.g. make run PROG=CBACT01C
 run-all:    ## run every program in corpus/programs.yaml
 	python tools/run_program.py --all
 
+grammar:    ## build the tree-sitter COBOL grammar into build/cobol.so
+	bash scripts/build_grammar.sh
+
+parse:      ## parse every registered program to build/parsed/
+	python tools/parse_program.py --all
+
 check:      ## re-run everything and diff against recorded golden output
 	python tools/run_program.py --all --check
 
