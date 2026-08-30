@@ -99,9 +99,17 @@ twelve weeks. If asked to make one work, push back before starting.
 
 ## Current state
 
-Week 1. Green: `CBACT01C`, `CBCUS01C`, `CBACT02C`, `CBACT03C`.
-WIP: `CBTRN01C` (abends at end), `CBACT04C` (won't compile — `PROCEDURE DIVISION
-USING`; also needs alternate-key support in the loader generator).
+Week 1. Green: `CBACT01C`, `CBCUS01C`, `CBACT02C`, `CBACT03C`, `CBACT04C`.
+WIP: `CBTRN01C` (abends at end — output is stable and matches golden, but the
+abend itself is unresolved).
+
+`CBACT04C` needed three things, all now in place: it is compiled with `-m` and
+reached through a generated driver (`tools/gen_driver.py`) because `cobc -x`
+rejects `PROCEDURE DIVISION USING`; `XREFFILE` is built with its alternate key
+so the BDB sidecar exists; and its `TRANSACT` output declares `volatile:` byte
+ranges, because the program stamps the wall clock into `TRAN-ORIG-TS` and
+`TRAN-PROC-TS`. Those 52 bytes per record are masked on both sides of the diff.
+The other 298 are still compared byte for byte.
 
 ## Working style
 

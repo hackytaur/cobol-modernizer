@@ -31,6 +31,13 @@ datasets:
     reclen: 50
     keylen: 16
     organization: indexed
+    # CBACT04C reads this file by account id, not card number, so its FD
+    # declares FD-XREF-ACCT-ID as an ALTERNATE RECORD KEY. BDB keeps that
+    # index in a sidecar (XREFFILE.1); without it OPEN returns status 35.
+    # Building it is safe for CBACT03C/CBTRN01C, whose FDs name only the
+    # primary key -- a program may declare fewer indexes than the file has.
+    alt_keys:
+      - {name: FD-XREF-ACCT-ID, offset: 25, length: 11}
   TCATBALF:
     flat: app/data/ASCII/tcatbal.txt
     reclen: 50
@@ -117,7 +124,17 @@ programs:
       ACCTFILE: ACCTFILE
     outputs: [TRANSACT]
     stubs: [CEE3ABD]
-    # WIP: XREFFILE here declares an ALTERNATE RECORD KEY. The generic
-    # loader only builds the primary key, so OPEN returns status 39
-    # (file attribute mismatch). Fix: teach gen_loader.py alternate keys.
-    status: wip
+    # Launched by JCL as EXEC PGM=CBACT04C,PARM='2022071800' (app/jcl/INTCALC.jcl)
+    # and declares PROCEDURE DIVISION USING, which cobc -x rejects. Compiled as
+    # a module and called from a generated driver instead. The parm is data, not
+    # config: it becomes the first 10 bytes of every TRAN-ID.
+    parm: '2022071800'
+    # 1300-B-WRITE-TX stamps the wall clock into both timestamp fields, so
+    # TRANSACT cannot be byte-stable. Offsets are from CVTRA05Y.
+    volatile:
+      TRANSACT:
+        reclen: 350
+        fields:
+          - {name: TRAN-ORIG-TS, offset: 278, length: 26}
+          - {name: TRAN-PROC-TS, offset: 304, length: 26}
+    status: green

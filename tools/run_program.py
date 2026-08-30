@@ -91,23 +91,98 @@ def build_dataset(dd: str, spec: dict, carddemo: Path) -> Path:
         shutil.copy(flat, target)
         return target
 
+    alt_args = []
+    for alt in spec.get("alt_keys") or []:
+        alt_args += ["--alt", f"{alt['offset']}:{alt['length']}"]
+
     loader_src = ROOT / "cobol" / "loaders" / f"LOAD{dd}.cbl"
-    sh([sys.executable, str(ROOT / "tools" / "gen_loader.py"),
-        f"LOAD{dd}"[:8], str(spec["reclen"]), str(spec["keylen"]), str(loader_src)])
+    r = sh(
+        [
+            sys.executable,
+            str(ROOT / "tools" / "gen_loader.py"),
+            f"LOAD{dd}"[:8],
+            str(spec["reclen"]),
+            str(spec["keylen"]),
+            str(loader_src),
+            *alt_args,
+        ]
+    )
+    if r.returncode:
+        sys.exit(f"loader generation failed for {dd}\n{r.stdout}{r.stderr}")
 
     loader_bin = BIN / f"LOAD{dd}"
     r = sh(["cobc", "-x", str(loader_src), "-o", str(loader_bin)])
     if r.returncode:
         sys.exit(f"loader compile failed for {dd}\n{r.stderr}")
 
+    # BDB keeps each alternate index in a sidecar (<file>.1, <file>.2, ...).
+    # Unlinking only the primary would leave a stale index behind.
     if target.exists():
         target.unlink()
+    for sidecar in sorted(WORK.glob(f"{dd}.*")):
+        sidecar.unlink()
     env = {**os.environ, "FLATFILE": str(flat), "IDXFILE": str(target)}
     r = sh([str(loader_bin)], env=env)
     if r.returncode or "FAILED" in r.stdout:
         sys.exit(f"loader run failed for {dd}\n{r.stdout}{r.stderr}")
     print(f"  {dd}: {r.stdout.strip()}")
     return target
+
+
+MASK_BYTE = b"~"
+
+
+def mask_volatile(data: bytes, spec: dict, label: str) -> bytes:
+    """Blank byte ranges that legitimately change every run.
+
+    CBACT04C stamps the wall clock into TRAN-ORIG-TS and TRAN-PROC-TS, so
+    TRANSACT can never be byte-identical between runs. Rather than drop the
+    file from verification, the volatile fields are declared in
+    corpus/programs.yaml and masked on both sides of the diff. Every other
+    byte still has to match exactly.
+
+    Golden output is stored already masked, so the committed baseline never
+    churns and `git diff` on corpus/golden/ stays meaningful.
+    """
+    reclen = spec["reclen"]
+    if reclen <= 0:
+        sys.exit(f"volatile spec for {label}: reclen must be positive")
+    if len(data) % reclen:
+        sys.exit(
+            f"volatile spec for {label}: {len(data)}B is not a whole number of {reclen}B records"
+        )
+
+    buf = bytearray(data)
+    for field in spec["fields"]:
+        off, length = field["offset"], field["length"]
+        if off < 0 or length < 1 or off + length > reclen:
+            sys.exit(
+                f"volatile field {field.get('name', '?')} in {label} "
+                f"falls outside a {reclen}B record"
+            )
+        for start in range(0, len(data), reclen):
+            buf[start + off : start + off + length] = MASK_BYTE * length
+    return bytes(buf)
+
+
+def outputs_match(fresh: Path, gold: Path, spec: dict | None) -> bool:
+    if not gold.exists():
+        return False
+    if spec is None:
+        return filecmp.cmp(fresh, gold, shallow=False)
+    return mask_volatile(fresh.read_bytes(), spec, fresh.name) == mask_volatile(
+        gold.read_bytes(), spec, gold.name
+    )
+
+
+def write_golden(rundir: Path, gold: Path, volatile: dict) -> None:
+    gold.mkdir(parents=True)
+    for f in sorted(rundir.iterdir()):
+        spec = volatile.get(f.name)
+        if spec is None:
+            shutil.copy(f, gold / f.name)
+        else:
+            (gold / f.name).write_bytes(mask_volatile(f.read_bytes(), spec, f.name))
 
 
 def run_program(name: str, cfg: dict, check: bool = False) -> bool:
@@ -118,7 +193,7 @@ def run_program(name: str, cfg: dict, check: bool = False) -> bool:
     carddemo = cfg["_carddemo"]
     print(f"\n=== {name} — {entry['description']}")
 
-    for dd, dataset in (entry.get("inputs") or {}).items():
+    for _dd, dataset in (entry.get("inputs") or {}).items():
         spec = cfg["datasets"].get(dataset)
         if spec is None:
             print(f"  SKIP: dataset {dataset} not declared")
@@ -126,12 +201,45 @@ def run_program(name: str, cfg: dict, check: bool = False) -> bool:
         build_dataset(dataset, spec, carddemo)
 
     src = carddemo / entry["source"]
-    exe = BIN / name
-    r = sh(["cobc", "-x", "-I", str(carddemo / "app" / "cpy"), str(src), "-o", str(exe)])
-    if r.returncode:
-        print(f"  COMPILE FAILED\n{r.stderr}")
-        return False
-    print("  compiled")
+    cpy = carddemo / "app" / "cpy"
+    parm = entry.get("parm")
+
+    if parm is None:
+        exe = BIN / name
+        r = sh(["cobc", "-x", "-I", str(cpy), str(src), "-o", str(exe)])
+        if r.returncode:
+            print(f"  COMPILE FAILED\n{r.stderr}")
+            return False
+        print("  compiled")
+    else:
+        # PROCEDURE DIVISION USING: -x cannot bind linkage, so build a module
+        # and reach it through a driver that supplies the JCL parm.
+        r = sh(["cobc", "-m", "-I", str(cpy), str(src), "-o", str(BIN / f"{name}.so")])
+        if r.returncode:
+            print(f"  COMPILE FAILED\n{r.stderr}")
+            return False
+
+        driver_src = ROOT / "cobol" / "drivers" / f"DRV{name}.cbl"
+        driver_src.parent.mkdir(parents=True, exist_ok=True)
+        r = sh(
+            [
+                sys.executable,
+                str(ROOT / "tools" / "gen_driver.py"),
+                name,
+                str(parm),
+                str(driver_src),
+            ]
+        )
+        if r.returncode:
+            print(f"  DRIVER GENERATION FAILED\n{r.stdout}{r.stderr}")
+            return False
+
+        exe = BIN / f"DRV{name}"
+        r = sh(["cobc", "-x", str(driver_src), "-o", str(exe)])
+        if r.returncode:
+            print(f"  DRIVER COMPILE FAILED\n{r.stderr}")
+            return False
+        print(f"  compiled as module, driver PARM='{parm}'")
 
     rundir = OUT / name
     if rundir.exists():
@@ -147,17 +255,26 @@ def run_program(name: str, cfg: dict, check: bool = False) -> bool:
     r = sh([str(exe)], env=env)
     (rundir / "stdout.txt").write_text(r.stdout)
     (rundir / "stderr.txt").write_text(r.stderr)
-    print(f"  ran: rc={r.returncode} stdout={len(r.stdout)}B "
-          f"outputs={[f.name for f in sorted(rundir.iterdir())]}")
+    print(
+        f"  ran: rc={r.returncode} stdout={len(r.stdout)}B "
+        f"outputs={[f.name for f in sorted(rundir.iterdir())]}"
+    )
 
     gold = GOLDEN / name
+    volatile = entry.get("volatile") or {}
+    masked = sorted(volatile)
+    if masked:
+        print(f"  volatile fields masked in {masked}")
+
     if check:
         if not gold.exists():
             print("  no golden output recorded yet")
             return False
-        diffs = [f.name for f in sorted(rundir.iterdir())
-                 if not (gold / f.name).exists()
-                 or not filecmp.cmp(f, gold / f.name, shallow=False)]
+        diffs = [
+            f.name
+            for f in sorted(rundir.iterdir())
+            if not outputs_match(f, gold / f.name, volatile.get(f.name))
+        ]
         if diffs:
             print(f"  DRIFT in {diffs}")
             return False
@@ -166,7 +283,7 @@ def run_program(name: str, cfg: dict, check: bool = False) -> bool:
 
     if gold.exists():
         shutil.rmtree(gold)
-    shutil.copytree(rundir, gold)
+    write_golden(rundir, gold, volatile)
     print(f"  golden output written to {gold.relative_to(ROOT)}")
     return True
 
@@ -175,8 +292,11 @@ def main() -> None:
     ap = argparse.ArgumentParser()
     ap.add_argument("program", nargs="?")
     ap.add_argument("--all", action="store_true")
-    ap.add_argument("--check", action="store_true",
-                    help="compare against recorded golden output instead of rewriting it")
+    ap.add_argument(
+        "--check",
+        action="store_true",
+        help="compare against recorded golden output instead of rewriting it",
+    )
     args = ap.parse_args()
 
     check_toolchain()
@@ -189,8 +309,10 @@ def main() -> None:
 
     results = {n: run_program(n, cfg, args.check) for n in names}
     ok = sum(results.values())
-    print(f"\n{ok}/{len(results)} green: "
-          + ", ".join(f"{n}={'ok' if v else 'FAIL'}" for n, v in results.items()))
+    print(
+        f"\n{ok}/{len(results)} green: "
+        + ", ".join(f"{n}={'ok' if v else 'FAIL'}" for n, v in results.items())
+    )
     sys.exit(0 if ok == len(results) else 1)
 
 
