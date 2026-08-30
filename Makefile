@@ -26,7 +26,7 @@ check:      ## re-run everything and diff against recorded golden output
 	python tools/run_program.py --all --check
 
 lint:
-	ruff check src tools && ruff format --check src tools
+	ruff check src tools tests && ruff format --check src tools tests
 
 test:
 	pytest -q
