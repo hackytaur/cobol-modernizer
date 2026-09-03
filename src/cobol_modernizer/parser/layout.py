@@ -159,8 +159,13 @@ def _build_tree(entries: list[Field_]) -> Field_:
     return root
 
 
-def resolve_copybook(name: str, search_path: Path) -> RecordLayout:
-    """Parse a copybook into a RecordLayout with byte offsets resolved.
+def resolve_record(source: str, label: str) -> RecordLayout:
+    """Resolve one raw fixed-format 01 block into a RecordLayout.
+
+    Same machinery as `resolve_copybook`, but fed text rather than a file, so
+    that record layouts declared inline in a program's FILE SECTION can be
+    resolved too. CBACT01C's OUT-ACCT-* and ARR-ACCT-* records live in FDs,
+    not in any .cpy, and the lineage graph needs field nodes for them.
 
     A copybook has no IDENTIFICATION DIVISION, so it cannot be parsed on its
     own -- it is spliced into DATA_SHELL first. Letting the grammar find item
@@ -172,17 +177,13 @@ def resolve_copybook(name: str, search_path: Path) -> RecordLayout:
 
     at 12 bytes instead of 7 without reporting anything wrong.
     """
-    path = Path(search_path) / f"{name}.cpy"
-    if not path.exists():
-        raise CopybookError(f"copybook not found: {path}")
-
-    # Bytes, not text: CODATECN.cpy is the one CRLF file in the corpus.
-    body = read_fixed_format(path.read_bytes().decode("utf-8", "replace")).text
+    body = read_fixed_format(source).text
     if not _LEVEL_LINE.search(body):
         raise CopybookError(
-            f"{name} has no level numbers -- it is a PROCEDURE DIVISION copybook, "
+            f"{label} has no level numbers -- it is a PROCEDURE DIVISION copybook, "
             "not a data layout, and needs PROCEDURE_SHELL"
         )
+    name = label
 
     tree = get_parser().parse(DATA_SHELL.format(body=body).encode())
     if errors := error_nodes(tree.root_node):
@@ -231,6 +232,15 @@ def resolve_copybook(name: str, search_path: Path) -> RecordLayout:
     total = _place(root, 0)
 
     return RecordLayout(copybook=name, record_name=root.name, length=total, root=root)
+
+
+def resolve_copybook(name: str, search_path: Path) -> RecordLayout:
+    """Resolve a .cpy member from `search_path` into a RecordLayout."""
+    path = Path(search_path) / f"{name}.cpy"
+    if not path.exists():
+        raise CopybookError(f"copybook not found: {path}")
+    # Bytes, not text: CODATECN.cpy is the one CRLF file in the corpus.
+    return resolve_record(path.read_bytes().decode("utf-8", "replace"), name)
 
 
 def expand_copy(source: str, search_path: Path, *, seen: frozenset[str] = frozenset()) -> str:

@@ -1,100 +1,109 @@
-# Week 3 handoff notes
+# Week 4 handoff notes
 
 ## Install
 
 ```bash
-tar xzf ../week3-layout.tar.gz
-pytest tests/test_pic.py -q      # 21 passed  -- pic.py is done
-pytest tests/test_layout.py -q   # 10 failed  -- that's the week
+tar xzf ../week4-lineage.tar.gz
+pip install "psycopg[binary]>=3.2"
+pytest tests/test_jcl.py -q                    # 8 passed -- jcl.py is done
+pytest tests/test_lineage.py -q -m db          # 5 failed -- that's the week
 ```
 
-`pic.py` is finished and tested. `layout.py` is a contract with two
-`NotImplementedError` stubs: `resolve_copybook` and `expand_copy`.
+`jcl.py` is finished and tested. `graph.py` has two `NotImplementedError`
+stubs. `schema.sql` is the Postgres DDL.
 
-## Four things I verified so you don't have to guess
+Postgres via Docker (you need it in Week 5 for pgvector anyway):
 
-**1. The grammar cannot parse a copybook standalone.**
-A `.cpy` has no IDENTIFICATION DIVISION, so tree-sitter treats the whole thing
-as garbage -- one ERROR node and 14 bogus `comment_entry`s. Splice it into a
-synthetic program shell first. `DATA_SHELL` in layout.py does this, and takes
-copybooks from unparseable to **26/29 clean**.
-
-**2. Copybooks come in two flavours.**
-The 3 that still fail (`CSSETATY`, `CSSTRPFY`, `CSUTLDPY`) are PROCEDURE
-DIVISION copybooks -- paragraphs and statements, not data items. They need
-`PROCEDURE_SHELL` instead. Detect the flavour before choosing a shell;
-guessing wrong produces confident nonsense.
-
-**3. A data item is not a line.**
-In CBACT01C:
-
-```
-          05  OUT-ACCT-CURR-CYC-DEBIT    PIC S9(10)V99
-                                         USAGE IS COMP-3.
+```bash
+docker run -d --name cm-pg -p 5432:5432 \
+  -e POSTGRES_PASSWORD=cobol -e POSTGRES_DB=lineage pgvector/pgvector:pg16
+psql postgresql://postgres:cobol@localhost:5432/lineage \
+  -f src/cobol_modernizer/lineage/schema.sql
 ```
 
-The `USAGE` clause is on the *next physical line*. An item runs until its
-terminating period, however many lines that takes. A line-based sweep sizes
-this field at 12 bytes instead of 7, and the record comes out 112 instead of
-107. Nothing errors -- you just get silently wrong offsets. Assemble logical
-items first, then parse them.
+Use the `pgvector/pgvector` image rather than plain `postgres` -- it is the
+same server with the extension available, and it saves you rebuilding the
+container next week.
 
-**4. `CODATECN.cpy` has CRLF line endings.** The only one in the corpus. A
-stray `\r` at the end of every token will produce baffling failures. Strip it
-in the reader, not at the call site.
+Add a `pg` fixture in `tests/conftest.py` that opens a connection and rolls
+back per test, and register the `db` marker in pyproject so `-m "not db"`
+works in CI.
 
-## The tests validate themselves
+## Three things I verified
 
-I deliberately avoided hand-written expected values. Every gate is anchored to
-an artifact that already exists:
+**1. DD names line up.** The COBOL `ASSIGN TO` name and the JCL DD name are
+the join key for the whole graph, and they match exactly:
 
-| Gate | Ground truth |
-|---|---|
-| 7 record layouts | registered record lengths from `corpus/programs.yaml` |
-| offsets contiguous | must sum to the same total |
-| first record decodes | `acctdata.txt` record 1 = account 1, balance +194.00 |
-| COMP-3 sizing | `corpus/golden/CBACT01C/OUTFILE` = 5350 bytes / 50 = **107** |
-| OCCURS handling | `corpus/golden/CBACT01C/ARRYFILE` = 5500 / 50 = **110** |
-| REDEFINES overlays | offsets must coincide with the base field |
+| Program | registry DDs | JCL DDs | delta |
+|---|---|---|---|
+| CBACT01C | 4 | 4 | - |
+| CBCUS01C | 1 | 1 | - |
+| CBACT02C | 1 | 1 | - |
+| CBACT03C | 1 | 1 | - |
+| CBACT04C | 5 | 6 | +XREFFIL1 |
+| CBTRN01C | 6 | **0** | no JCL at all |
 
-The 107 and 110 are the good ones. They come from bytes GnuCOBOL actually
-wrote in Week 1, so if your layout calculator is wrong, real output disagrees
-with it. That is exactly the shape of the Week 8 harness, at small scale.
+**2. `XREFFIL1` is the alternate index.** It points at
+`AWS.M2.CARDDEMO.CARDXREF.VSAM.AIX.PATH`. That is the same fact as the
+`ALTERNATE RECORD KEY` you handled in Week 1, recorded on the JCL side.
+The graph should resolve it to the same dataset node as `XREFFILE`, not a
+separate one -- otherwise every query about the cross-reference file returns
+half the answer.
 
-Arithmetic worth checking by hand once:
-- OUTFILE: `11+1+12+12+12+10+10+10+12+7+10 = 107` (the 7 is the COMP-3 field)
-- ARRYFILE: `11 + 5*(12+7) + 4 = 110`
+**3. `CBTRN01C` has no JCL.** Nothing in `app/jcl/` or `app/proc/` runs it.
+Not a bug in the parser -- the member genuinely is not there. Finding
+unscheduled or dead programs is a headline output of real modernization work,
+so make the graph surface it rather than quietly skip it. There is a gate for
+this (`test_orphan_program_detected`) and it is good blog-post material.
 
-## Sizing rules encoded in pic.py
+## Bonus: the layout calculator is now confirmed three ways
 
-- `V` is an implied decimal point -- **no byte**. Scale is metadata.
-- `S` is an overpunch sign folded into the last digit -- **no byte**, unless
-  `SIGN IS SEPARATE`. CardDemo never uses it.
-- `P` is a scaling position outside the stored digits -- no byte.
-- COMP-3: `(digits // 2) + 1`. `S9(10)V99` = 12 digits = **7 bytes**.
-- COMP/BINARY: sized by digit count, not digits. 1-4 -> 2, 5-9 -> 4, 10-18 -> 8.
+The JCL DCB for CBACT01C says `LRECL=107` and `LRECL=110`.
 
-`decode_overpunch` / `encode_overpunch` round-trip. Week 8's synthetic data
-generator needs the encoder, so it is written now rather than later.
+- JCL DCB: 107 / 110
+- Week 3 copybook layout: 107 / 110
+- Week 1 golden bytes (5350/50, 5500/50): 107 / 110
 
-## Where OCCURS and REDEFINES actually appear
-
-- OCCURS: `COADM02Y`, `COMEN02Y`, `CVEXPORT`, and CBACT01C's ARRYFILE FD
-- REDEFINES: `COADM02Y`, `CODATECN`, `COMEN02Y`, `CSDAT01Y`, `CSUTLDWY`,
-  `CVCRD01Y`, `CVEXPORT`
-- COMP-3: `CVEXPORT`, and CBACT01C's OUTFILE/ARRYFILE FDs
-
-None of the seven *record* copybooks use them, which is why a naive flat sum
-gets 300/500/150/50/50/50/350 right. Do not let that fool you -- the FDs in
-the programs do use them, and Week 7 translates those.
+Three independent sources, no hand-typed expectations. If your layout code
+ever drifts, all three disagree at once. That is what a real test suite feels
+like, and it is worth saying out loud in Week 12.
 
 ## Order I'd do it in
 
-1. Logical item assembly (multi-line -> one item). Everything rests on this.
-2. Level tree + offsets, no OCCURS/REDEFINES. Gets you the 7 record layouts.
-3. OCCURS: multiplies group length.
-4. REDEFINES: resets the cursor to the base field's offset.
-5. `expand_copy` with REPLACING last -- CardDemo barely uses REPLACING, so it
-   is the lowest-value piece despite being the most fiddly.
+1. **Nodes first, no edges.** programs + datasets from `ProgramAST.files`,
+   fields from `RecordLayout`. Get the counts right before adding edges.
+2. **Program-to-dataset edges** (READS/WRITES) from `ASSIGN TO` plus the
+   COBOL `OPEN` mode. Cross-check against JCL `DISP`: `SHR`/`OLD` reads,
+   `NEW`/`MOD` writes. Where they disagree, the COBOL wins -- JCL describes
+   allocation, not intent.
+3. **Jobs and DSNs** from `parse_jcl`. This is what turns "ACCTFILE" into
+   "AWS.M2.CARDDEMO.ACCTDATA.VSAM.KSDS".
+4. **MOVES_TO edges** between field nodes, from `Paragraph.moves`. This is the
+   week's real content -- everything above it you could approximate with grep.
+5. **`field_lineage`** as a recursive CTE. Guard against cycles: COBOL
+   cheerfully moves A to B in one paragraph and B to A in another.
 
-Steps 1-2 turn 7 of the 10 failing gates green. Do not start step 5 until then.
+Steps 1-3 turn 3 of the 5 gates green. Step 4 is where the week actually is.
+
+## Watch out for
+
+**Idempotency.** `build_graph` must be safe to run twice. The `UNIQUE`
+constraint on `edges` gives you `ON CONFLICT DO NOTHING` for free -- use it
+rather than truncating, so you can rebuild incrementally later.
+
+**Don't over-model MOVE.** Group moves, reference modification
+(`FIELD(1:4)`), and `CORRESPONDING` all exist. Handle elementary-to-elementary
+first and record the rest as a lower-confidence edge. A graph with 80% of
+edges and honest confidence beats one with 100% of edges you cannot trust.
+
+**Keep the paragraph and line number on every edge.** Week 6 cites rules back
+to source, and retrofitting provenance onto an edge table you already built is
+miserable.
+
+## The query that has to work by Friday
+
+> Which programs write to `ACCT-CURR-BAL`, in which paragraph, and which
+> physical dataset does the value land in?
+
+If you can answer that end to end, the graph is real. If you cannot, it is a
+pile of rows. Screenshot the answer -- it goes in the README.
