@@ -43,8 +43,10 @@ _FIGURATIVE = frozenset(
 )  # fmt: skip
 
 _FD_LINE = re.compile(r"^FD\s+([\w-]+)", re.I)
-_01_LINE = re.compile(r"^01\s+[\w-]+", re.I)
+_01_LINE = re.compile(r"^01\s+([\w-]+)", re.I)
 _END_FILE_SECTION = re.compile(r"^(WORKING-STORAGE|LOCAL-STORAGE|LINKAGE|PROCEDURE)\b", re.I)
+_WS_START = re.compile(r"^(WORKING-STORAGE|LOCAL-STORAGE)\s+SECTION", re.I)
+_WS_END = re.compile(r"^(LINKAGE\s+SECTION|PROCEDURE\s+DIVISION)\b", re.I)
 
 
 def _is_field_ref(token: str) -> str | None:
@@ -57,7 +59,8 @@ def _is_field_ref(token: str) -> str | None:
     notes -- recorded, but indistinguishable from a whole-field move until
     `edges` grows a confidence column.
     """
-    name = token.strip().split("(", 1)[0].strip()
+    raw = token.strip()
+    name = raw.split("(", 1)[0].strip()
     if not name or name.upper() in _FIGURATIVE:
         return None
     if name[0] in "'\"" or name[0].isdigit():
@@ -65,6 +68,11 @@ def _is_field_ref(token: str) -> str | None:
     if name[0] in "+-" and name[1:2] and (name[1].isdigit() or name[1] == "."):
         return None
     return name.upper()
+
+
+def _is_partial(token: str) -> bool:
+    """True when the operand is reference-modified or subscripted."""
+    return "(" in token
 
 
 def _fd_records(source: str) -> dict[str, str]:
@@ -104,6 +112,34 @@ def _fd_records(source: str) -> dict[str, str]:
     if fd_name and buffer:
         records[fd_name] = "\n".join(buffer)
     return records
+
+
+def _ws_records(source: str) -> list[str]:
+    """Raw text of each 01 record in WORKING-STORAGE / LOCAL-STORAGE.
+
+    These are program-local: six programs each declare their own IO-STATUS.
+    Their field nodes carry the program name so they stay distinct -- one
+    shared IO-STATUS node would let a MOVE in CBACT01C and a MOVE in CBACT04C
+    meet, and field_lineage would report a data path between two programs
+    that never exchange a byte.
+    """
+    blocks: list[list[str]] = []
+    in_ws = False
+    for raw in source.splitlines():
+        code = raw[6:72].ljust(66)
+        if code[0] in "*/":
+            continue
+        text = code[1:].strip()
+        if not in_ws:
+            in_ws = bool(_WS_START.match(text))
+            continue
+        if _WS_END.match(text):
+            break
+        if _01_LINE.match(text):
+            blocks.append([raw])
+        elif blocks:
+            blocks[-1].append(raw)
+    return ["\n".join(b) for b in blocks]
 
 
 # --- node upserts ----------------------------------------------------------
@@ -153,14 +189,17 @@ def _dataset_node(conn, dd_name: str, *, organization=None, lrecl=None) -> int:
     )
 
 
-def _field_node(conn, dataset_id: int | None, copybook: str, field) -> int:
+def _field_node(
+    conn, dataset_id: int | None, copybook: str, field, program: str | None = None
+) -> int:
     info = field.info()
     conn.execute(
-        """INSERT INTO fields (dataset_id, copybook, name, level, byte_offset,
+        """INSERT INTO fields (dataset_id, program, copybook, name, level, byte_offset,
                                byte_length, picture, usage, python_type)
-           VALUES (%s, %s, %s, %s, %s, %s, %s, %s, %s) ON CONFLICT DO NOTHING""",
+           VALUES (%s, %s, %s, %s, %s, %s, %s, %s, %s, %s) ON CONFLICT DO NOTHING""",
         (
             dataset_id,
+            program,
             copybook,
             field.name,
             field.level,
@@ -174,8 +213,10 @@ def _field_node(conn, dataset_id: int | None, copybook: str, field) -> int:
     return _scalar(
         conn,
         """SELECT id FROM fields
-           WHERE dataset_id IS NOT DISTINCT FROM %s AND name = %s ORDER BY id LIMIT 1""",
-        (dataset_id, field.name),
+           WHERE dataset_id IS NOT DISTINCT FROM %s
+             AND program IS NOT DISTINCT FROM %s
+             AND name = %s ORDER BY id LIMIT 1""",
+        (dataset_id, program, field.name),
     )
 
 
@@ -187,12 +228,21 @@ def _job_node(conn, job) -> int:
     return _scalar(conn, "SELECT id FROM jobs WHERE name = %s", (job.name,))
 
 
-def _edge(conn, src: NodeRef, dst: NodeRef, edge_type: str, *, paragraph=None, source_line=None):
+def _edge(
+    conn,
+    src: NodeRef,
+    dst: NodeRef,
+    edge_type: str,
+    *,
+    paragraph=None,
+    source_line=None,
+    confidence: str = "high",
+):
     conn.execute(
         """INSERT INTO edges (source_kind, source_id, target_kind, target_id,
-                              edge_type, paragraph, source_line)
-           VALUES (%s, %s, %s, %s, %s, %s, %s) ON CONFLICT DO NOTHING""",
-        (src.kind, src.id, dst.kind, dst.id, edge_type, paragraph, source_line),
+                              edge_type, paragraph, source_line, confidence)
+           VALUES (%s, %s, %s, %s, %s, %s, %s, %s) ON CONFLICT DO NOTHING""",
+        (src.kind, src.id, dst.kind, dst.id, edge_type, paragraph, source_line, confidence),
     )
 
 
@@ -231,13 +281,41 @@ def build_graph(conn, *, carddemo_root, registry) -> dict[str, int]:
                     conn, file_entry.assign_to, organization=file_entry.organization
                 )
 
-    # FD-declared records belong to a specific dataset; copybook records are
-    # working storage and are left unattached (dataset_id NULL), which the
-    # fields_unique NULLS NOT DISTINCT constraint makes globally unique by name.
+    # record name -> DD name, pooled across every program before any field
+    # node is made. CBACT02C binds CARD-RECORD to CARDFILE via READ ... INTO;
+    # CBTRN01C copies CVACT02Y but never reads into it. Resolving per program
+    # would give CBTRN01C a second, dataset-less copy of every CVACT02Y field,
+    # splitting one logical field across two nodes.
+    record_to_dd: dict[str, str] = {}
+    fd_records: dict[str, dict[str, str]] = {}
+    sources: dict[str, str] = {}
     for entry, ast in asts.values():
+        sources[entry["name"]] = (root / entry["source"]).read_text()
+        fd_records[entry["name"]] = _fd_records(sources[entry["name"]])
         by_logical = {f.logical_name.upper(): f.assign_to for f in ast.files}
-        for fd_name, block in _fd_records((root / entry["source"]).read_text()).items():
-            dd_name = by_logical.get(fd_name)
+        for binding in ast.record_bindings:
+            dd_name = by_logical.get(binding.file.upper())
+            if dd_name is None:
+                # WRITE names the FD's own 01 record, not the SELECT name.
+                for fd_name, block in fd_records[entry["name"]].items():
+                    if re.search(rf"^\s*01\s+{re.escape(binding.file)}\b", block, re.I | re.M):
+                        dd_name = by_logical.get(fd_name)
+                        break
+            if dd_name:
+                record_to_dd.setdefault(binding.record.upper(), dd_name)
+
+    # Three sources of field nodes, in increasing distance from the dataset:
+    #
+    #   1. FD records            attached by DD name -- but the FD is a blob
+    #                            (ACCTFILE's is FD-ACCT-ID + 289 filler bytes)
+    #   2. copybook records      attached via READ ... INTO / WRITE ... FROM,
+    #                            which is what makes ACCT-CURR-BAL joinable to
+    #                            a physical DSN at all
+    #   3. WORKING-STORAGE 01s   never a dataset; scoped to their program
+    seen_copybooks: set[str] = set()
+    for entry, ast in asts.values():
+        for fd_name, block in fd_records[entry["name"]].items():
+            dd_name = {f.logical_name.upper(): f.assign_to for f in ast.files}.get(fd_name)
             try:
                 layout = resolve_record(block, f"{ast.program_id}:{fd_name}")
             except CopybookError:
@@ -247,13 +325,29 @@ def build_graph(conn, *, carddemo_root, registry) -> dict[str, int]:
                 fields.setdefault(field.name.upper(), node)
 
         for copybook in ast.copybooks:
+            if copybook.name in seen_copybooks:
+                continue
             try:
                 layout = resolve_copybook(copybook.name, cpy_dir)
             except CopybookError:
                 continue  # PROCEDURE DIVISION copybooks carry no data items
+            seen_copybooks.add(copybook.name)
+            dd_name = record_to_dd.get(layout.record_name.upper())
+            dataset_id = datasets.get(dd_name) if dd_name else None
             for field in layout.root.flatten():
-                node = _field_node(conn, None, layout.copybook, field)
+                node = _field_node(conn, dataset_id, layout.copybook, field)
                 fields.setdefault(field.name.upper(), node)
+
+        for block in _ws_records(sources[entry["name"]]):
+            try:
+                layout = resolve_record(block, f"{ast.program_id}:WS")
+            except CopybookError:
+                continue
+            for field in layout.root.flatten():
+                node = _field_node(conn, None, layout.copybook, field, program=ast.program_id)
+                # Program-local, so keyed by program: a bare name would let
+                # six programs' IO-STATUS collapse into one node.
+                fields.setdefault(f"{ast.program_id}:{field.name.upper()}", node)
 
     # ---- pass 2: READS / WRITES --------------------------------------------
     # Direction comes from the COBOL side (the registry mirrors how each file
@@ -331,26 +425,45 @@ def build_graph(conn, *, carddemo_root, registry) -> dict[str, int]:
                 )
 
     # ---- pass 4: MOVES_TO ---------------------------------------------------
-    # Provenance is the paragraph and its first line. `Paragraph.moves` carries
-    # no per-statement line number, so a citation lands on the paragraph rather
-    # than the MOVE itself -- see the note in NOTES.md.
+    # An operand resolves against the program's own WORKING-STORAGE first, then
+    # against the shared record-field namespace. Confidence records which:
+    # record-to-record is `high`, anything routed through working storage is
+    # `medium`, and a reference-modified or subscripted operand is `low`
+    # because the field is right but the byte range is not.
     for _entry, ast in asts.values():
         regions = [*ast.paragraphs] + ([ast.main_body] if ast.main_body else [])
+
+        def resolve(name: str, program=ast.program_id) -> tuple[int | None, bool]:
+            """(node id, is_working_storage)."""
+            local = fields.get(f"{program}:{name}")
+            if local is not None:
+                return local, True
+            return fields.get(name), False
+
         for region in regions:
-            for raw_src, raw_dst in region.moves:
-                src_name, dst_name = _is_field_ref(raw_src), _is_field_ref(raw_dst)
+            for move in region.moves:
+                src_name = _is_field_ref(move.source)
+                dst_name = _is_field_ref(move.target)
                 if not src_name or not dst_name:
                     continue
-                src_id, dst_id = fields.get(src_name), fields.get(dst_name)
+                src_id, src_ws = resolve(src_name)
+                dst_id, dst_ws = resolve(dst_name)
                 if src_id is None or dst_id is None:
                     continue
+                if _is_partial(move.source) or _is_partial(move.target):
+                    confidence = "low"
+                elif src_ws or dst_ws:
+                    confidence = "medium"
+                else:
+                    confidence = "high"
                 _edge(
                     conn,
                     NodeRef("field", src_id),
                     NodeRef("field", dst_id),
                     "MOVES_TO",
                     paragraph=region.name,
-                    source_line=region.source.start_line,
+                    source_line=move.line,
+                    confidence=confidence,
                 )
 
     counts = {

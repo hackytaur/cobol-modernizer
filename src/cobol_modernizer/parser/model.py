@@ -36,6 +36,37 @@ class FileControlEntry(BaseModel):
     source: SourceRef
 
 
+class MoveStatement(BaseModel):
+    """One MOVE source -> target pair, with the line it happened on.
+
+    `line` is the original file line, mapped back through
+    ReadResult.original_lineno -- continuation lines collapse during reading,
+    so a raw tree-sitter row would drift from the file. Week 6 cites business
+    rules back to source, and a citation that lands on the paragraph header
+    instead of the statement is not a citation.
+    """
+
+    source: str
+    target: str
+    line: int
+
+
+class RecordBinding(BaseModel):
+    """READ <file> INTO <record>, or WRITE <record> FROM <record>.
+
+    The FD declares a blob -- ACCTFILE's FD is FD-ACCT-ID plus a 289-byte
+    FD-ACCT-DATA -- while the copybook 01 the bytes are read into carries the
+    real layout. This binding is the only thing that connects them, and
+    without it a field like ACCT-CURR-BAL belongs to no dataset and cannot be
+    joined to a physical DSN.
+    """
+
+    file: str  # SELECT / FD logical name
+    record: str  # the 01 the bytes are copied to or from
+    mode: Literal["read_into", "write_from"]
+    line: int
+
+
 class CopyDirective(BaseModel):
     name: str
     replacing: dict[str, str] = Field(default_factory=dict)
@@ -55,7 +86,7 @@ class Paragraph(BaseModel):
     calls: list[str] = Field(default_factory=list)  # CALL 'PROG'
     reads: list[str] = Field(default_factory=list)  # file logical names
     writes: list[str] = Field(default_factory=list)
-    moves: list[tuple[str, str]] = Field(default_factory=list)  # (from, to)
+    moves: list[MoveStatement] = Field(default_factory=list)
     comments: list[str] = Field(default_factory=list)  # for Week 6
     source: SourceRef
 
@@ -64,7 +95,10 @@ class ProgramAST(BaseModel):
     # v2 added `main_body`. v1 silently dropped every statement between
     # PROCEDURE DIVISION and the first paragraph header, which in CBACT04C is
     # where the account, xref and disclosure-group lookup keys are built.
-    schema_version: Literal[2] = 2
+    # v3 gave every MOVE its own line number and added `record_bindings`.
+    # Under v2 a lineage edge could only cite the paragraph it sat in, and
+    # copybook fields could not be attached to the dataset they describe.
+    schema_version: Literal[3] = 3
     program_id: str
     source_file: str
     parse_clean: bool  # no ERROR or MISSING nodes
@@ -72,6 +106,10 @@ class ProgramAST(BaseModel):
 
     copybooks: list[CopyDirective] = Field(default_factory=list)
     files: list[FileControlEntry] = Field(default_factory=list)
+
+    # READ ... INTO / WRITE ... FROM. Binds a file to the 01 record that
+    # carries its real layout; see RecordBinding.
+    record_bindings: list[RecordBinding] = Field(default_factory=list)
     paragraphs: list[Paragraph] = Field(default_factory=list)
 
     # Statements in the PROCEDURE DIVISION that precede the first paragraph

@@ -40,7 +40,15 @@ from pathlib import Path
 from tree_sitter import Node
 
 from .grammar import error_nodes, find_all, get_parser, text_of, walk
-from .model import CopyDirective, FileControlEntry, Paragraph, ProgramAST, SourceRef
+from .model import (
+    CopyDirective,
+    FileControlEntry,
+    MoveStatement,
+    Paragraph,
+    ProgramAST,
+    RecordBinding,
+    SourceRef,
+)
 from .reader import ReadResult, read_fixed_format
 
 # Grammar token -> model literal. The grammar emits the COBOL keyword as the
@@ -171,11 +179,11 @@ def _move_pairs(node: Node) -> list[tuple[str, str]]:
     return [(source, _flat(t)) for t in operands[1:] if t.type == "qualified_word"]
 
 
-def _scan_region(root: Node, start_byte: int, end_byte: int) -> dict:
+def _scan_region(root: Node, start_byte: int, end_byte: int, result: ReadResult) -> dict:
     """Collect the statements of one byte range of the PROCEDURE DIVISION."""
     performs: list[str] = []
     calls: list[str] = []
-    moves: list[tuple[str, str]] = []
+    moves: list[MoveStatement] = []
     for node in walk(root):
         if not (start_byte <= node.start_byte < end_byte):
             continue
@@ -186,7 +194,11 @@ def _scan_region(root: Node, start_byte: int, end_byte: int) -> dict:
             if len(target) >= 2:
                 calls.append(target[1].strip("'\""))
         elif node.type == "move_statement":
-            moves.extend(_move_pairs(node))
+            # The statement's own row, not the enclosing paragraph's.
+            line = result.original_lineno(node.start_point[0])
+            moves.extend(
+                MoveStatement(source=src, target=dst, line=line) for src, dst in _move_pairs(node)
+            )
     return {
         "performs": sorted(set(performs)),
         "calls": sorted(set(calls)),
@@ -221,7 +233,7 @@ def _main_body(root: Node, result: ReadResult, filename: str) -> Paragraph | Non
 
     headers = _headers(root)
     end_byte = headers[0].start_byte if headers else procedure.end_byte
-    found = _scan_region(root, procedure.start_byte, end_byte)
+    found = _scan_region(root, procedure.start_byte, end_byte, result)
     if not any(found.values()):
         return None
 
@@ -238,6 +250,50 @@ def _main_body(root: Node, result: ReadResult, filename: str) -> Paragraph | Non
     )
 
 
+def _record_bindings(root: Node, result: ReadResult) -> list[RecordBinding]:
+    """READ <file> INTO <record> and WRITE <record> FROM <record>.
+
+    The grammar gives no node for the INTO/FROM keyword, so the keyword is
+    checked in the statement text before the second operand is trusted:
+    `READ XREF-FILE KEY IS FD-XREF-CARD-NUM` has the same child shape as a
+    READ ... INTO, and reading the key as a record layout would attach a
+    dataset to the wrong copybook.
+    """
+    out: list[RecordBinding] = []
+    for node in walk(root):
+        if node.type not in ("read_statement", "write_statement"):
+            continue
+        words = text_of(node).upper().split()
+        operands = node.named_children
+        line = result.original_lineno(node.start_point[0])
+
+        if node.type == "read_statement":
+            if "INTO" not in words or len(operands) < 2:
+                continue
+            out.append(
+                RecordBinding(
+                    file=_flat(operands[0]),
+                    record=_flat(operands[1]),
+                    mode="read_into",
+                    line=line,
+                )
+            )
+        else:
+            if "FROM" not in words or len(operands) < 2:
+                continue
+            # WRITE <fd-record> FROM <working-storage record>: the FD record
+            # names the file, the FROM operand carries the real layout.
+            out.append(
+                RecordBinding(
+                    file=_flat(operands[0]),
+                    record=_flat(operands[1]),
+                    mode="write_from",
+                    line=line,
+                )
+            )
+    return out
+
+
 def _paragraphs(root: Node, result: ReadResult, filename: str) -> list[Paragraph]:
     """Paragraphs span from their own header to the next one."""
     headers = _headers(root)
@@ -250,7 +306,7 @@ def _paragraphs(root: Node, result: ReadResult, filename: str) -> list[Paragraph
         out.append(
             Paragraph(
                 name=name,
-                **_scan_region(root, header.end_byte, body_end),
+                **_scan_region(root, header.end_byte, body_end, result),
                 source=_ref(header, result, filename),
             )
         )
@@ -271,6 +327,7 @@ def parse_program(path: str | Path) -> ProgramAST:
         error_count=len(errors),
         copybooks=_copybooks(root, result, path.name),
         files=_file_control(root, result, path.name),
+        record_bindings=_record_bindings(root, result),
         paragraphs=_paragraphs(root, result, path.name),
         main_body=_main_body(root, result, path.name),
     )

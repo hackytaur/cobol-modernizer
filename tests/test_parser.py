@@ -81,6 +81,40 @@ def test_moves_captured_for_lineage():
     assert any(p.moves for p in ast.paragraphs)
 
 
+def test_every_move_cites_its_own_line_not_the_paragraph_header():
+    """A citation that points at the paragraph header is not a citation.
+
+    1300-POPUL-ACCT-RECORD begins at line 215 and its MOVEs run 216-228. Under
+    schema v2 every lineage edge from this paragraph cited 215.
+    """
+    para = next(
+        p for p in parse_program(src("CBACT01C")).paragraphs if p.name == "1300-POPUL-ACCT-RECORD"
+    )
+    assert para.moves
+    assert all(m.line > para.source.start_line for m in para.moves)
+    assert len({m.line for m in para.moves}) > 1, "all moves share one line"
+
+
+def test_read_into_binds_a_file_to_its_real_record_layout():
+    """The FD is a blob; the copybook 01 read into carries the layout.
+
+    Without this binding ACCT-CURR-BAL belongs to no dataset, and "which
+    physical dataset does the value land in" has no join to make.
+    """
+    bindings = parse_program(src("CBACT01C")).record_bindings
+    assert any(
+        b.mode == "read_into" and b.file == "ACCTFILE-FILE" and b.record == "ACCOUNT-RECORD"
+        for b in bindings
+    )
+
+
+def test_read_key_is_not_mistaken_for_a_record():
+    """`READ XREF-FILE ... KEY IS FD-XREF-CARD-NUM` has the same child shape
+    as a READ ... INTO. Trusting position alone binds the key as a layout."""
+    for binding in parse_program(src("CBTRN01C")).record_bindings:
+        assert not binding.record.startswith("FD-XREF-CARD-NUM")
+
+
 def test_assembler_call_detected():
     ast = parse_program(src("CBACT01C"))
     assert "COBDATFT" in {c for p in ast.paragraphs for c in p.calls}
@@ -89,8 +123,8 @@ def test_assembler_call_detected():
 # --- schema v2: the un-named main body ---
 
 
-def test_schema_version_is_2():
-    assert parse_program(src("CBACT01C")).schema_version == 2
+def test_schema_version_is_3():
+    assert parse_program(src("CBACT01C")).schema_version == 3
 
 
 def test_main_body_captures_the_unnamed_region():
@@ -101,7 +135,7 @@ def test_main_body_captures_the_unnamed_region():
     """
     mb = parse_program(src("CBACT04C")).main_body
     assert mb is not None
-    targets = {t for _, t in mb.moves}
+    targets = {m.target for m in mb.moves}
     assert {"FD-ACCT-ID", "FD-XREF-ACCT-ID", "FD-DIS-ACCT-GROUP-ID"} <= targets
 
 
